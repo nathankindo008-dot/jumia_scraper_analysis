@@ -1,0 +1,1105 @@
+2025-12-24 02:57:55,380 - jumia_scraper - INFO - scraping page=1/4
+2025-12-24 02:57:58,750 - jumia_scraper - WARNING - fetch_page error attempt=1 url=https://www.jumia.ci/mlp-telephones-et-tablettes/?page=1 err=404 Client Error: Not Found for url: https://www.jumia.ci/mlp-telephones-et-tablettes/?page=1
+2025-12-24 02:58:03,195 - jumia_scraper - WARNING - fetch_page error attempt=2 url=https://www.jumia.ci/mlp-telephones-et-tablettes/?page=1 err=404 Client Error: Not Found for url: https://www.jumia.ci/mlp-telephones-et-tablettes/?page=1
+2025-12-24 02:58:09,563 - jumia_scraper - WARNING - fetch_page error attempt=3 url=https://www.jumia.ci/mlp-telephones-et-tablettes/?page=1 err=404 Client Error: Not Found for url: https://www.jumia.ci/mlp-telephones-et-tablettes/?page=1
+2025-12-24 02:58:09,594 - jumia_scraper - WARNING - skip page=1 (no html)
+2025-12-24 02:58:09,596 - jumia_scraper - INFO - scraping page=2/4
+2025-12-24 02:58:11,915 - jumia_scraper - WARNING - fetch_page error attempt=1 url=https://www.jumia.ci/mlp-telephones-et-tablettes/?page=2 err=404 Client Error: Not Found for url: https://www.jumia.ci/mlp-telephones-et-tablettes/?page=2
+2025-12-24 02:58:16,263 - jumia_scraper - WARNING - fetch_page error attempt=2 url=https://www.jumia.ci/mlp-telephones-et-tablettes/?page=2 err=404 Client Error: Not Found for url: https://www.jumia.ci/mlp-telephones-et-tablettes/?page=2
+2025-12-24 02:58:22,733 - jumia_scraper - WARNING - fetch_page error attempt=3 url=https://www.jumia.ci/mlp-telephones-et-tablettes/?page=2 err=404 Client Error: Not Found for url: https://www.jumia.ci/mlp-telephones-et-tablettes/?page=2
+2025-12-24 02:58:22,735 - jumia_scraper - WARNING - skip page=2 (no html)
+2025-12-24 02:58:22,735 - jumia_scraper - INFO - scraping page=3/4
+2025-12-24 02:58:25,076 - jumia_scraper - WARNING - fetch_page error attempt=1 url=https://www.jumia.ci/mlp-telephones-et-tablettes/?page=3 err=404 Client Error: Not Found for url: https://www.jumia.ci/mlp-telephones-et-tablettes/?page=3
+2025-12-24 02:58:29,414 - jumia_scraper - WARNING - fetch_page error attempt=2 url=https://www.jumia.ci/mlp-telephones-et-tablettes/?page=3 err=404 Client Error: Not Found for url: https://www.jumia.ci/mlp-telephones-et-tablettes/?page=3
+2025-12-24 02:58:35,782 - jumia_scraper - WARNING - fetch_page error attempt=3 url=https://www.jumia.ci/mlp-telephones-et-tablettes/?page=3 err=404 Client Error: Not Found for url: https://www.jumia.ci/mlp-telephones-et-tablettes/?page=3
+2025-12-24 02:58:35,783 - jumia_scraper - WARNING - skip page=3 (no html)
+2025-12-24 02:58:35,784 - jumia_scraper - INFO - scraping page=4/4
+2025-12-24 02:58:38,133 - jumia_scraper - WARNING - fetch_page error attempt=1 url=https://www.jumia.ci/mlp-telephones-et-tablettes/?page=4 err=404 Client Error: Not Found for url: https://www.jumia.ci/mlp-telephones-et-tablettes/?page=4
+2025-12-24 02:58:42,465 - jumia_scraper - WARNING - fetch_page error attempt=2 url=https://www.jumia.ci/mlp-telephones-et-tablettes/?page=4 err=404 Client Error: Not Found for url: https://www.jumia.ci/mlp-telephones-et-tablettes/?page=4
+2025-12-24 02:58:48,824 - jumia_scraper - WARNING - fetch_page error attempt=3 url=https://www.jumia.ci/mlp-telephones-et-tablettes/?page=4 err=404 Client Error: Not Found for url: https://www.jumia.ci/mlp-telephones-et-tablettes/?page=4
+2025-12-24 02:58:48,825 - jumia_scraper - WARNING - skip page=4 (no html)
+2025-12-24 02:58:50,218 - jumia_scraper - INFO - scraping page=1/4
+2025-12-24 02:58:53,283 - jumia_scraper - WARNING - fetch_page error attempt=1 url=https://www.jumia.ci/mlp-telephones-et-tablettes/?page=1 err=404 Client Error: Not Found for url: https://www.jumia.ci/mlp-telephones-et-tablettes/?page=1
+2025-12-24 02:58:57,612 - jumia_scraper - WARNING - fetch_page error attempt=2 url=https://www.jumia.ci/mlp-telephones-et-tablettes/?page=1 err=404 Client Error: Not Found for url: https://www.jumia.ci/mlp-telephones-et-tablettes/?page=1
+2025-12-24 02:59:04,040 - jumia_scraper - WARNING - fetch_page error attempt=3 url=https://www.jumia.ci/mlp-telephones-et-tablettes/?page=1 err=404 Client Error: Not Found for url: https://www.jumia.ci/mlp-telephones-et-tablettes/?page=1
+2025-12-24 02:59:04,040 - jumia_scraper - WARNING - skip page=1 (no html)
+2025-12-24 02:59:04,041 - jumia_scraper - INFO - scraping page=2/4
+2025-12-24 02:59:06,424 - jumia_scraper - WARNING - fetch_page error attempt=1 url=https://www.jumia.ci/mlp-telephones-et-tablettes/?page=2 err=404 Client Error: Not Found for url: https://www.jumia.ci/mlp-telephones-et-tablettes/?page=2
+2025-12-24 02:59:10,728 - jumia_scraper - WARNING - fetch_page error attempt=2 url=https://www.jumia.ci/mlp-telephones-et-tablettes/?page=2 err=404 Client Error: Not Found for url: https://www.jumia.ci/mlp-telephones-et-tablettes/?page=2
+2025-12-24 02:59:17,040 - jumia_scraper - WARNING - fetch_page error attempt=3 url=https://www.jumia.ci/mlp-telephones-et-tablettes/?page=2 err=404 Client Error: Not Found for url: https://www.jumia.ci/mlp-telephones-et-tablettes/?page=2
+2025-12-24 02:59:17,041 - jumia_scraper - WARNING - skip page=2 (no html)
+2025-12-24 02:59:17,042 - jumia_scraper - INFO - scraping page=3/4
+2025-12-24 02:59:19,388 - jumia_scraper - WARNING - fetch_page error attempt=1 url=https://www.jumia.ci/mlp-telephones-et-tablettes/?page=3 err=404 Client Error: Not Found for url: https://www.jumia.ci/mlp-telephones-et-tablettes/?page=3
+2025-12-24 02:59:23,710 - jumia_scraper - WARNING - fetch_page error attempt=2 url=https://www.jumia.ci/mlp-telephones-et-tablettes/?page=3 err=404 Client Error: Not Found for url: https://www.jumia.ci/mlp-telephones-et-tablettes/?page=3
+2025-12-24 02:59:30,050 - jumia_scraper - WARNING - fetch_page error attempt=3 url=https://www.jumia.ci/mlp-telephones-et-tablettes/?page=3 err=404 Client Error: Not Found for url: https://www.jumia.ci/mlp-telephones-et-tablettes/?page=3
+2025-12-24 02:59:30,051 - jumia_scraper - WARNING - skip page=3 (no html)
+2025-12-24 02:59:30,052 - jumia_scraper - INFO - scraping page=4/4
+2025-12-24 02:59:32,386 - jumia_scraper - WARNING - fetch_page error attempt=1 url=https://www.jumia.ci/mlp-telephones-et-tablettes/?page=4 err=404 Client Error: Not Found for url: https://www.jumia.ci/mlp-telephones-et-tablettes/?page=4
+2025-12-24 02:59:36,744 - jumia_scraper - WARNING - fetch_page error attempt=2 url=https://www.jumia.ci/mlp-telephones-et-tablettes/?page=4 err=404 Client Error: Not Found for url: https://www.jumia.ci/mlp-telephones-et-tablettes/?page=4
+2025-12-24 02:59:43,065 - jumia_scraper - WARNING - fetch_page error attempt=3 url=https://www.jumia.ci/mlp-telephones-et-tablettes/?page=4 err=404 Client Error: Not Found for url: https://www.jumia.ci/mlp-telephones-et-tablettes/?page=4
+2025-12-24 02:59:43,066 - jumia_scraper - WARNING - skip page=4 (no html)
+2025-12-24 03:01:47,631 - jumia_scraper - INFO - scraping page=1/4
+2025-12-24 03:01:52,541 - jumia_scraper - INFO - page=1 extracted=0
+2025-12-24 03:01:52,543 - jumia_scraper - INFO - page=1 saved_total=0
+2025-12-24 03:01:52,543 - jumia_scraper - INFO - scraping page=2/4
+2025-12-24 03:01:57,278 - jumia_scraper - INFO - page=2 extracted=0
+2025-12-24 03:01:57,279 - jumia_scraper - INFO - page=2 saved_total=0
+2025-12-24 03:01:57,280 - jumia_scraper - INFO - scraping page=3/4
+2025-12-24 03:02:00,813 - jumia_scraper - INFO - page=3 extracted=0
+2025-12-24 03:02:00,814 - jumia_scraper - INFO - page=3 saved_total=0
+2025-12-24 03:02:00,815 - jumia_scraper - INFO - scraping page=4/4
+2025-12-24 03:02:04,701 - jumia_scraper - INFO - page=4 extracted=0
+2025-12-24 03:02:04,702 - jumia_scraper - INFO - page=4 saved_total=0
+2025-12-24 03:04:34,829 - jumia_scraper - INFO - scraping page=1/4
+2025-12-24 03:04:39,638 - jumia_scraper - INFO - page=1 extracted=66
+2025-12-24 03:04:39,903 - jumia_scraper - INFO - page=1 saved_total=66
+2025-12-24 03:04:39,903 - jumia_scraper - INFO - scraping page=2/4
+2025-12-24 03:04:42,977 - jumia_scraper - INFO - page=2 extracted=38
+2025-12-24 03:04:43,074 - jumia_scraper - INFO - page=2 saved_total=104
+2025-12-24 03:04:43,075 - jumia_scraper - INFO - scraping page=3/4
+2025-12-24 03:04:46,087 - jumia_scraper - INFO - page=3 extracted=33
+2025-12-24 03:04:46,153 - jumia_scraper - INFO - page=3 saved_total=137
+2025-12-24 03:04:46,154 - jumia_scraper - INFO - scraping page=4/4
+2025-12-24 03:04:49,187 - jumia_scraper - INFO - page=4 extracted=36
+2025-12-24 03:04:49,280 - jumia_scraper - INFO - page=4 saved_total=173
+2025-12-24 03:20:00,927 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-24 03:20:00,930 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-24 03:20:00,930 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-24 03:20:00,931 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-24 03:20:00,932 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-30 21:24:25,416 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-30 21:24:25,419 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-30 21:24:25,419 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-30 21:24:25,421 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-30 21:24:25,422 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-30 21:26:15,848 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-30 21:26:15,850 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-30 21:26:15,850 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-30 21:26:15,851 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-30 21:26:15,852 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-30 21:29:06,814 - routes - INFO - Manual scrape triggered via API
+2025-12-30 21:29:06,818 - jumia_scraper - INFO - scraping page=1/4
+2025-12-30 21:29:11,799 - jumia_scraper - INFO - page=1 extracted=59
+2025-12-30 21:29:11,917 - jumia_scraper - INFO - page=1 saved_total=59
+2025-12-30 21:29:11,917 - jumia_scraper - INFO - scraping page=2/4
+2025-12-30 21:29:15,411 - jumia_scraper - INFO - page=2 extracted=33
+2025-12-30 21:29:15,505 - jumia_scraper - INFO - page=2 saved_total=92
+2025-12-30 21:29:15,506 - jumia_scraper - INFO - scraping page=3/4
+2025-12-30 21:29:18,760 - jumia_scraper - INFO - page=3 extracted=36
+2025-12-30 21:29:18,888 - jumia_scraper - INFO - page=3 saved_total=128
+2025-12-30 21:29:18,889 - jumia_scraper - INFO - scraping page=4/4
+2025-12-30 21:29:22,080 - jumia_scraper - INFO - page=4 extracted=39
+2025-12-30 21:29:22,310 - jumia_scraper - INFO - page=4 saved_total=167
+2025-12-30 21:29:22,312 - routes - INFO - Manual scrape completed: 167 products
+2025-12-30 21:33:53,473 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-30 21:33:53,475 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-30 21:33:53,475 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-30 21:33:53,477 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-30 21:33:53,477 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-30 21:34:33,738 - routes - INFO - Manual scrape triggered via API
+2025-12-30 21:34:33,743 - jumia_scraper - INFO - scraping page=1/4
+2025-12-30 21:34:38,413 - jumia_scraper - INFO - page=1 extracted=59
+2025-12-30 21:34:38,562 - jumia_scraper - INFO - page=1 saved_total=59
+2025-12-30 21:34:38,562 - jumia_scraper - INFO - scraping page=2/4
+2025-12-30 21:34:41,791 - jumia_scraper - INFO - page=2 extracted=33
+2025-12-30 21:34:41,886 - jumia_scraper - INFO - page=2 saved_total=92
+2025-12-30 21:34:41,887 - jumia_scraper - INFO - scraping page=3/4
+2025-12-30 21:34:44,944 - jumia_scraper - INFO - page=3 extracted=36
+2025-12-30 21:34:45,183 - jumia_scraper - INFO - page=3 saved_total=128
+2025-12-30 21:34:45,185 - jumia_scraper - INFO - scraping page=4/4
+2025-12-30 21:34:48,368 - jumia_scraper - INFO - page=4 extracted=39
+2025-12-30 21:34:48,600 - jumia_scraper - INFO - page=4 saved_total=167
+2025-12-30 21:34:48,601 - routes - INFO - Manual scrape completed: 167 products
+2025-12-30 21:40:15,625 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-30 21:40:15,628 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-30 21:40:15,628 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-30 21:40:15,630 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-30 21:40:15,630 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-30 21:40:46,004 - routes - INFO - Manual scrape triggered via API
+2025-12-30 21:40:46,010 - jumia_scraper - INFO - scraping page=1/4
+2025-12-30 21:40:52,533 - jumia_scraper - INFO - page=1 extracted=59
+2025-12-30 21:40:52,852 - jumia_scraper - INFO - page=1 saved_total=59
+2025-12-30 21:40:52,854 - jumia_scraper - INFO - scraping page=2/4
+2025-12-30 21:40:57,008 - jumia_scraper - INFO - page=2 extracted=33
+2025-12-30 21:40:57,193 - jumia_scraper - INFO - page=2 saved_total=92
+2025-12-30 21:40:57,194 - jumia_scraper - INFO - scraping page=3/4
+2025-12-30 21:41:00,154 - jumia_scraper - INFO - page=3 extracted=36
+2025-12-30 21:41:00,374 - jumia_scraper - INFO - page=3 saved_total=128
+2025-12-30 21:41:00,374 - jumia_scraper - INFO - scraping page=4/4
+2025-12-30 21:41:03,741 - jumia_scraper - INFO - page=4 extracted=39
+2025-12-30 21:41:03,992 - jumia_scraper - INFO - page=4 saved_total=167
+2025-12-30 21:41:03,993 - routes - INFO - Manual scrape completed: 167 products
+2025-12-30 21:56:23,023 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-30 21:56:23,025 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-30 21:56:23,025 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-30 21:56:23,026 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-30 21:56:23,027 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-30 21:56:44,985 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-30 21:56:44,988 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-30 21:56:44,988 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-30 21:56:44,989 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-30 21:56:44,990 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-30 21:58:00,496 - routes - INFO - Manual scrape triggered via API
+2025-12-30 21:58:00,503 - jumia_scraper - INFO - scraping page=1/4
+2025-12-30 21:58:05,600 - jumia_scraper - INFO - page=1 extracted=59
+2025-12-30 21:58:05,976 - jumia_scraper - INFO - page=1 saved_total=59
+2025-12-30 21:58:05,977 - jumia_scraper - INFO - scraping page=2/4
+2025-12-30 21:58:10,441 - jumia_scraper - INFO - page=2 extracted=33
+2025-12-30 21:58:10,558 - jumia_scraper - INFO - page=2 saved_total=92
+2025-12-30 21:58:10,559 - jumia_scraper - INFO - scraping page=3/4
+2025-12-30 21:58:13,352 - jumia_scraper - INFO - page=3 extracted=36
+2025-12-30 21:58:13,452 - jumia_scraper - INFO - page=3 saved_total=128
+2025-12-30 21:58:13,452 - jumia_scraper - INFO - scraping page=4/4
+2025-12-30 21:58:16,139 - jumia_scraper - INFO - page=4 extracted=39
+2025-12-30 21:58:16,223 - jumia_scraper - INFO - page=4 saved_total=167
+2025-12-30 21:58:16,224 - routes - INFO - Manual scrape completed: 167 products
+2025-12-30 22:31:22,096 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-30 22:31:22,097 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-30 22:31:22,097 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-30 22:31:22,098 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-30 22:31:22,098 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-30 22:32:39,298 - routes - INFO - Manual scrape triggered via API
+2025-12-30 22:32:39,303 - jumia_scraper - INFO - scraping page=1/4
+2025-12-30 22:32:44,764 - jumia_scraper - INFO - page=1 extracted=59
+2025-12-30 22:32:44,896 - jumia_scraper - INFO - page=1 saved_total=59
+2025-12-30 22:32:44,896 - jumia_scraper - INFO - scraping page=2/4
+2025-12-30 22:32:48,799 - jumia_scraper - INFO - page=2 extracted=32
+2025-12-30 22:32:48,836 - jumia_scraper - INFO - page=2 saved_total=91
+2025-12-30 22:32:48,836 - jumia_scraper - INFO - scraping page=3/4
+2025-12-30 22:32:52,005 - jumia_scraper - INFO - page=3 extracted=38
+2025-12-30 22:32:52,052 - jumia_scraper - INFO - page=3 saved_total=129
+2025-12-30 22:32:52,052 - jumia_scraper - INFO - scraping page=4/4
+2025-12-30 22:32:55,124 - jumia_scraper - INFO - page=4 extracted=39
+2025-12-30 22:32:55,170 - jumia_scraper - INFO - page=4 saved_total=168
+2025-12-30 22:32:55,171 - routes - INFO - Manual scrape completed: 168 products
+2025-12-30 22:34:25,563 - routes - INFO - Manual scrape triggered via API
+2025-12-30 22:34:25,566 - jumia_scraper - INFO - scraping page=1/4
+2025-12-30 22:34:28,836 - jumia_scraper - INFO - page=1 extracted=59
+2025-12-30 22:34:28,958 - jumia_scraper - INFO - page=1 saved_total=59
+2025-12-30 22:34:28,959 - jumia_scraper - INFO - scraping page=2/4
+2025-12-30 22:34:31,991 - jumia_scraper - INFO - page=2 extracted=33
+2025-12-30 22:34:32,082 - jumia_scraper - INFO - page=2 saved_total=92
+2025-12-30 22:34:32,082 - jumia_scraper - INFO - scraping page=3/4
+2025-12-30 22:34:35,526 - jumia_scraper - INFO - page=3 extracted=38
+2025-12-30 22:34:35,608 - jumia_scraper - INFO - page=3 saved_total=130
+2025-12-30 22:34:35,608 - jumia_scraper - INFO - scraping page=4/4
+2025-12-30 22:34:37,291 - routes - INFO - Manual scrape triggered via API
+2025-12-30 22:34:37,292 - jumia_scraper - INFO - scraping page=1/4
+2025-12-30 22:34:38,317 - jumia_scraper - INFO - page=4 extracted=39
+2025-12-30 22:34:38,386 - jumia_scraper - INFO - page=4 saved_total=169
+2025-12-30 22:34:38,386 - routes - INFO - Manual scrape completed: 169 products
+2025-12-30 22:34:40,892 - jumia_scraper - INFO - page=1 extracted=59
+2025-12-30 22:34:40,979 - jumia_scraper - INFO - page=1 saved_total=59
+2025-12-30 22:34:40,980 - jumia_scraper - INFO - scraping page=2/4
+2025-12-30 22:34:43,869 - jumia_scraper - INFO - page=2 extracted=32
+2025-12-30 22:34:43,941 - jumia_scraper - INFO - page=2 saved_total=91
+2025-12-30 22:34:43,942 - jumia_scraper - INFO - scraping page=3/4
+2025-12-30 22:34:46,210 - routes - INFO - Manual scrape triggered via API
+2025-12-30 22:34:46,212 - jumia_scraper - INFO - scraping page=1/4
+2025-12-30 22:34:46,876 - jumia_scraper - INFO - page=3 extracted=38
+2025-12-30 22:34:46,934 - jumia_scraper - INFO - page=3 saved_total=129
+2025-12-30 22:34:46,934 - jumia_scraper - INFO - scraping page=4/4
+2025-12-30 22:34:49,766 - jumia_scraper - INFO - page=1 extracted=59
+2025-12-30 22:34:49,907 - jumia_scraper - INFO - page=4 extracted=39
+2025-12-30 22:34:50,014 - jumia_scraper - INFO - page=1 saved_total=59
+2025-12-30 22:34:50,014 - jumia_scraper - INFO - scraping page=2/4
+2025-12-30 22:34:50,093 - jumia_scraper - INFO - page=4 saved_total=168
+2025-12-30 22:34:50,094 - routes - INFO - Manual scrape completed: 168 products
+2025-12-30 22:34:52,939 - jumia_scraper - INFO - page=2 extracted=32
+2025-12-30 22:34:53,026 - jumia_scraper - INFO - page=2 saved_total=91
+2025-12-30 22:34:53,026 - jumia_scraper - INFO - scraping page=3/4
+2025-12-30 22:34:55,837 - jumia_scraper - INFO - page=3 extracted=38
+2025-12-30 22:34:55,919 - jumia_scraper - INFO - page=3 saved_total=129
+2025-12-30 22:34:55,920 - jumia_scraper - INFO - scraping page=4/4
+2025-12-30 22:34:58,806 - jumia_scraper - INFO - page=4 extracted=39
+2025-12-30 22:34:58,898 - jumia_scraper - INFO - page=4 saved_total=168
+2025-12-30 22:34:58,899 - routes - INFO - Manual scrape completed: 168 products
+2025-12-30 22:38:29,893 - routes - INFO - Manual scrape triggered via API
+2025-12-30 22:38:29,894 - jumia_scraper - INFO - scraping page=1/4
+2025-12-30 22:38:33,978 - jumia_scraper - INFO - page=1 extracted=59
+2025-12-30 22:38:34,096 - jumia_scraper - INFO - page=1 saved_total=59
+2025-12-30 22:38:34,096 - jumia_scraper - INFO - scraping page=2/4
+2025-12-30 22:38:37,492 - jumia_scraper - INFO - page=2 extracted=33
+2025-12-30 22:38:37,563 - jumia_scraper - INFO - page=2 saved_total=92
+2025-12-30 22:38:37,564 - jumia_scraper - INFO - scraping page=3/4
+2025-12-30 22:38:40,756 - routes - INFO - Manual scrape triggered via API
+2025-12-30 22:38:40,759 - jumia_scraper - INFO - scraping page=1/4
+2025-12-30 22:38:41,552 - jumia_scraper - INFO - page=3 extracted=38
+2025-12-30 22:38:41,621 - jumia_scraper - INFO - page=3 saved_total=130
+2025-12-30 22:38:41,621 - jumia_scraper - INFO - scraping page=4/4
+2025-12-30 22:38:44,834 - jumia_scraper - INFO - page=1 extracted=59
+2025-12-30 22:38:44,926 - jumia_scraper - INFO - page=4 extracted=39
+2025-12-30 22:38:45,070 - jumia_scraper - INFO - page=1 saved_total=59
+2025-12-30 22:38:45,070 - jumia_scraper - INFO - scraping page=2/4
+2025-12-30 22:38:45,149 - jumia_scraper - INFO - page=4 saved_total=169
+2025-12-30 22:38:45,149 - routes - INFO - Manual scrape completed: 169 products
+2025-12-30 22:38:47,835 - jumia_scraper - INFO - page=2 extracted=32
+2025-12-30 22:38:47,893 - jumia_scraper - INFO - page=2 saved_total=91
+2025-12-30 22:38:47,893 - jumia_scraper - INFO - scraping page=3/4
+2025-12-30 22:38:49,144 - routes - INFO - Manual scrape triggered via API
+2025-12-30 22:38:49,146 - jumia_scraper - INFO - scraping page=1/4
+2025-12-30 22:38:50,772 - jumia_scraper - INFO - page=3 extracted=38
+2025-12-30 22:38:50,843 - jumia_scraper - INFO - page=3 saved_total=129
+2025-12-30 22:38:50,844 - jumia_scraper - INFO - scraping page=4/4
+2025-12-30 22:38:52,684 - jumia_scraper - INFO - page=1 extracted=59
+2025-12-30 22:38:52,744 - jumia_scraper - INFO - page=1 saved_total=59
+2025-12-30 22:38:52,744 - jumia_scraper - INFO - scraping page=2/4
+2025-12-30 22:38:53,744 - jumia_scraper - INFO - page=4 extracted=39
+2025-12-30 22:38:53,789 - jumia_scraper - INFO - page=4 saved_total=168
+2025-12-30 22:38:53,790 - routes - INFO - Manual scrape completed: 168 products
+2025-12-30 22:38:55,488 - jumia_scraper - INFO - page=2 extracted=32
+2025-12-30 22:38:55,526 - jumia_scraper - INFO - page=2 saved_total=91
+2025-12-30 22:38:55,527 - jumia_scraper - INFO - scraping page=3/4
+2025-12-30 22:38:58,246 - jumia_scraper - INFO - page=3 extracted=38
+2025-12-30 22:38:58,291 - jumia_scraper - INFO - page=3 saved_total=129
+2025-12-30 22:38:58,291 - jumia_scraper - INFO - scraping page=4/4
+2025-12-30 22:39:01,004 - jumia_scraper - INFO - page=4 extracted=39
+2025-12-30 22:39:01,105 - jumia_scraper - INFO - page=4 saved_total=168
+2025-12-30 22:39:01,106 - routes - INFO - Manual scrape completed: 168 products
+2025-12-30 22:39:50,388 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-30 22:39:50,390 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-30 22:39:50,391 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-30 22:39:50,391 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-30 22:39:50,392 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-30 22:40:08,865 - routes - INFO - Manual scrape triggered via API
+2025-12-30 22:40:08,869 - jumia_scraper - INFO - scraping page=1/4
+2025-12-30 22:40:12,425 - jumia_scraper - INFO - page=1 extracted=59
+2025-12-30 22:40:12,597 - jumia_scraper - INFO - page=1 saved_total=59
+2025-12-30 22:40:12,597 - jumia_scraper - INFO - scraping page=2/4
+2025-12-30 22:40:15,382 - jumia_scraper - INFO - page=2 extracted=31
+2025-12-30 22:40:15,438 - jumia_scraper - INFO - page=2 saved_total=90
+2025-12-30 22:40:15,438 - jumia_scraper - INFO - scraping page=3/4
+2025-12-30 22:40:18,676 - jumia_scraper - INFO - page=3 extracted=38
+2025-12-30 22:40:18,753 - jumia_scraper - INFO - page=3 saved_total=128
+2025-12-30 22:40:18,754 - jumia_scraper - INFO - scraping page=4/4
+2025-12-30 22:40:21,650 - jumia_scraper - INFO - page=4 extracted=39
+2025-12-30 22:40:21,730 - jumia_scraper - INFO - page=4 saved_total=167
+2025-12-30 22:40:21,731 - routes - INFO - Manual scrape completed: 167 products
+2025-12-30 22:40:26,982 - routes - INFO - Manual scrape triggered via API
+2025-12-30 22:40:26,985 - jumia_scraper - INFO - scraping page=1/4
+2025-12-30 22:40:32,329 - jumia_scraper - INFO - page=1 extracted=59
+2025-12-30 22:40:32,433 - jumia_scraper - INFO - page=1 saved_total=59
+2025-12-30 22:40:32,433 - jumia_scraper - INFO - scraping page=2/4
+2025-12-30 22:40:35,367 - jumia_scraper - INFO - page=2 extracted=32
+2025-12-30 22:40:35,445 - jumia_scraper - INFO - page=2 saved_total=91
+2025-12-30 22:40:35,446 - jumia_scraper - INFO - scraping page=3/4
+2025-12-30 22:40:38,146 - jumia_scraper - INFO - page=3 extracted=38
+2025-12-30 22:40:38,243 - jumia_scraper - INFO - page=3 saved_total=129
+2025-12-30 22:40:38,243 - jumia_scraper - INFO - scraping page=4/4
+2025-12-30 22:40:40,998 - jumia_scraper - INFO - page=4 extracted=39
+2025-12-30 22:40:41,058 - jumia_scraper - INFO - page=4 saved_total=168
+2025-12-30 22:40:41,058 - routes - INFO - Manual scrape completed: 168 products
+2025-12-30 22:40:43,675 - routes - INFO - Manual scrape triggered via API
+2025-12-30 22:40:43,678 - jumia_scraper - INFO - scraping page=1/4
+2025-12-30 22:40:46,995 - jumia_scraper - INFO - page=1 extracted=59
+2025-12-30 22:40:47,127 - jumia_scraper - INFO - page=1 saved_total=59
+2025-12-30 22:40:47,128 - jumia_scraper - INFO - scraping page=2/4
+2025-12-30 22:40:49,963 - jumia_scraper - INFO - page=2 extracted=32
+2025-12-30 22:40:50,049 - jumia_scraper - INFO - page=2 saved_total=91
+2025-12-30 22:40:50,050 - jumia_scraper - INFO - scraping page=3/4
+2025-12-30 22:40:52,731 - jumia_scraper - INFO - page=3 extracted=38
+2025-12-30 22:40:52,792 - jumia_scraper - INFO - page=3 saved_total=129
+2025-12-30 22:40:52,792 - jumia_scraper - INFO - scraping page=4/4
+2025-12-30 22:40:55,595 - jumia_scraper - INFO - page=4 extracted=39
+2025-12-30 22:40:55,668 - jumia_scraper - INFO - page=4 saved_total=168
+2025-12-30 22:40:55,669 - routes - INFO - Manual scrape completed: 168 products
+2025-12-30 22:41:08,207 - routes - INFO - Manual scrape triggered via API
+2025-12-30 22:41:08,209 - jumia_scraper - INFO - scraping page=1/4
+2025-12-30 22:41:11,861 - jumia_scraper - INFO - page=1 extracted=59
+2025-12-30 22:41:11,958 - jumia_scraper - INFO - page=1 saved_total=59
+2025-12-30 22:41:11,958 - jumia_scraper - INFO - scraping page=2/4
+2025-12-30 22:41:14,790 - jumia_scraper - INFO - page=2 extracted=32
+2025-12-30 22:41:14,841 - jumia_scraper - INFO - page=2 saved_total=91
+2025-12-30 22:41:14,841 - jumia_scraper - INFO - scraping page=3/4
+2025-12-30 22:41:17,614 - jumia_scraper - INFO - page=3 extracted=38
+2025-12-30 22:41:17,693 - jumia_scraper - INFO - page=3 saved_total=129
+2025-12-30 22:41:17,694 - jumia_scraper - INFO - scraping page=4/4
+2025-12-30 22:41:20,451 - jumia_scraper - INFO - page=4 extracted=39
+2025-12-30 22:41:20,541 - jumia_scraper - INFO - page=4 saved_total=168
+2025-12-30 22:41:20,542 - routes - INFO - Manual scrape completed: 168 products
+2025-12-30 22:43:39,665 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-30 22:43:39,666 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-30 22:43:39,666 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-30 22:43:39,666 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-30 22:43:39,667 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-30 22:44:12,837 - routes - INFO - Manual scrape triggered via API
+2025-12-30 22:44:12,839 - jumia_scraper - INFO - scraping page=1/4
+2025-12-30 22:44:16,488 - jumia_scraper - INFO - page=1 extracted=59
+2025-12-30 22:44:16,605 - jumia_scraper - INFO - page=1 saved_total=59
+2025-12-30 22:44:16,605 - jumia_scraper - INFO - scraping page=2/4
+2025-12-30 22:44:19,316 - jumia_scraper - INFO - page=2 extracted=31
+2025-12-30 22:44:19,415 - jumia_scraper - INFO - page=2 saved_total=90
+2025-12-30 22:44:19,416 - jumia_scraper - INFO - scraping page=3/4
+2025-12-30 22:44:22,238 - jumia_scraper - INFO - page=3 extracted=39
+2025-12-30 22:44:22,311 - jumia_scraper - INFO - page=3 saved_total=129
+2025-12-30 22:44:22,311 - jumia_scraper - INFO - scraping page=4/4
+2025-12-30 22:44:25,500 - jumia_scraper - INFO - page=4 extracted=39
+2025-12-30 22:44:25,595 - jumia_scraper - INFO - page=4 saved_total=168
+2025-12-30 22:44:25,595 - routes - INFO - Manual scrape completed: 168 products
+2025-12-30 22:44:33,501 - routes - INFO - Manual scrape triggered via API
+2025-12-30 22:44:33,502 - jumia_scraper - INFO - scraping page=1/4
+2025-12-30 22:44:37,517 - jumia_scraper - INFO - page=1 extracted=59
+2025-12-30 22:44:37,622 - jumia_scraper - INFO - page=1 saved_total=59
+2025-12-30 22:44:37,623 - jumia_scraper - INFO - scraping page=2/4
+2025-12-30 22:44:40,932 - jumia_scraper - INFO - page=2 extracted=32
+2025-12-30 22:44:41,010 - jumia_scraper - INFO - page=2 saved_total=91
+2025-12-30 22:44:41,011 - jumia_scraper - INFO - scraping page=3/4
+2025-12-30 22:44:43,845 - jumia_scraper - INFO - page=3 extracted=39
+2025-12-30 22:44:43,945 - jumia_scraper - INFO - page=3 saved_total=130
+2025-12-30 22:44:43,946 - jumia_scraper - INFO - scraping page=4/4
+2025-12-30 22:44:46,716 - jumia_scraper - INFO - page=4 extracted=39
+2025-12-30 22:44:46,779 - jumia_scraper - INFO - page=4 saved_total=169
+2025-12-30 22:44:46,779 - routes - INFO - Manual scrape completed: 169 products
+2025-12-30 22:50:29,541 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-30 22:50:29,542 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-30 22:50:29,542 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-30 22:50:29,542 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-30 22:50:29,543 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-30 22:51:29,420 - routes - INFO - Manual scrape triggered via API
+2025-12-30 22:51:29,424 - jumia_scraper - INFO - scraping page=1/4
+2025-12-30 22:51:33,676 - jumia_scraper - INFO - page=1 extracted=59
+2025-12-30 22:51:33,804 - jumia_scraper - INFO - page=1 saved_total=59
+2025-12-30 22:51:33,804 - jumia_scraper - INFO - scraping page=2/4
+2025-12-30 22:51:36,777 - jumia_scraper - INFO - page=2 extracted=31
+2025-12-30 22:51:36,849 - jumia_scraper - INFO - page=2 saved_total=90
+2025-12-30 22:51:36,850 - jumia_scraper - INFO - scraping page=3/4
+2025-12-30 22:51:39,234 - routes - INFO - Manual scrape triggered via API
+2025-12-30 22:51:39,238 - jumia_scraper - INFO - scraping page=1/4
+2025-12-30 22:51:39,597 - jumia_scraper - INFO - page=3 extracted=38
+2025-12-30 22:51:39,684 - jumia_scraper - INFO - page=3 saved_total=128
+2025-12-30 22:51:39,684 - jumia_scraper - INFO - scraping page=4/4
+2025-12-30 22:51:42,810 - jumia_scraper - INFO - page=1 extracted=59
+2025-12-30 22:51:42,970 - jumia_scraper - INFO - page=4 extracted=39
+2025-12-30 22:51:43,104 - jumia_scraper - INFO - page=1 saved_total=59
+2025-12-30 22:51:43,105 - jumia_scraper - INFO - scraping page=2/4
+2025-12-30 22:51:43,202 - jumia_scraper - INFO - page=4 saved_total=167
+2025-12-30 22:51:43,203 - routes - INFO - Manual scrape completed: 167 products
+2025-12-30 22:51:45,860 - jumia_scraper - INFO - page=2 extracted=31
+2025-12-30 22:51:45,937 - jumia_scraper - INFO - page=2 saved_total=90
+2025-12-30 22:51:45,938 - jumia_scraper - INFO - scraping page=3/4
+2025-12-30 22:51:48,786 - jumia_scraper - INFO - page=3 extracted=39
+2025-12-30 22:51:48,855 - jumia_scraper - INFO - page=3 saved_total=129
+2025-12-30 22:51:48,856 - jumia_scraper - INFO - scraping page=4/4
+2025-12-30 22:51:51,741 - jumia_scraper - INFO - page=4 extracted=39
+2025-12-30 22:51:51,817 - jumia_scraper - INFO - page=4 saved_total=168
+2025-12-30 22:51:51,818 - routes - INFO - Manual scrape completed: 168 products
+2025-12-30 22:53:19,334 - routes - INFO - Manual scrape triggered via API
+2025-12-30 22:53:19,336 - jumia_scraper - INFO - scraping page=1/4
+2025-12-30 22:53:22,812 - jumia_scraper - INFO - page=1 extracted=59
+2025-12-30 22:53:22,909 - jumia_scraper - INFO - page=1 saved_total=59
+2025-12-30 22:53:22,910 - jumia_scraper - INFO - scraping page=2/4
+2025-12-30 22:53:25,648 - jumia_scraper - INFO - page=2 extracted=31
+2025-12-30 22:53:25,702 - jumia_scraper - INFO - page=2 saved_total=90
+2025-12-30 22:53:25,702 - jumia_scraper - INFO - scraping page=3/4
+2025-12-30 22:53:28,483 - jumia_scraper - INFO - page=3 extracted=39
+2025-12-30 22:53:28,553 - jumia_scraper - INFO - page=3 saved_total=129
+2025-12-30 22:53:28,554 - jumia_scraper - INFO - scraping page=4/4
+2025-12-30 22:53:31,292 - jumia_scraper - INFO - page=4 extracted=39
+2025-12-30 22:53:31,335 - jumia_scraper - INFO - page=4 saved_total=168
+2025-12-30 22:53:31,336 - routes - INFO - Manual scrape completed: 168 products
+2025-12-30 22:53:50,049 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-30 22:53:50,050 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-30 22:53:50,051 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-30 22:53:50,052 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-30 22:53:50,052 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-30 22:54:20,694 - routes - INFO - Manual scrape triggered via API
+2025-12-30 22:54:20,697 - jumia_scraper - INFO - scraping page=1/4
+2025-12-30 22:54:35,107 - jumia_scraper - INFO - page=1 extracted=59
+2025-12-30 22:54:35,264 - jumia_scraper - INFO - page=1 saved_total=59
+2025-12-30 22:54:35,265 - jumia_scraper - INFO - scraping page=2/4
+2025-12-30 22:54:38,956 - jumia_scraper - INFO - page=2 extracted=31
+2025-12-30 22:54:39,036 - jumia_scraper - INFO - page=2 saved_total=90
+2025-12-30 22:54:39,036 - jumia_scraper - INFO - scraping page=3/4
+2025-12-30 22:54:46,526 - jumia_scraper - INFO - page=3 extracted=39
+2025-12-30 22:54:46,632 - jumia_scraper - INFO - page=3 saved_total=129
+2025-12-30 22:54:46,633 - jumia_scraper - INFO - scraping page=4/4
+2025-12-30 22:54:49,430 - jumia_scraper - INFO - page=4 extracted=39
+2025-12-30 22:54:49,518 - jumia_scraper - INFO - page=4 saved_total=168
+2025-12-30 22:54:49,519 - routes - INFO - Manual scrape completed: 168 products
+2025-12-30 23:11:45,323 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-30 23:11:45,325 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-30 23:11:45,325 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-30 23:11:45,325 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-30 23:11:45,326 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-30 23:20:13,383 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-30 23:20:13,384 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-30 23:20:13,384 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-30 23:20:13,385 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-30 23:20:13,385 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-30 23:20:26,425 - routes - INFO - Manual scrape triggered via API
+2025-12-30 23:20:26,427 - jumia_scraper - INFO - scraping page=1/4
+2025-12-30 23:20:53,878 - jumia_scraper - INFO - page=1 extracted=59
+2025-12-30 23:20:54,008 - jumia_scraper - INFO - page=1 saved_total=59
+2025-12-30 23:20:54,009 - jumia_scraper - INFO - scraping page=2/4
+2025-12-30 23:20:57,247 - jumia_scraper - INFO - page=2 extracted=31
+2025-12-30 23:20:57,310 - jumia_scraper - INFO - page=2 saved_total=90
+2025-12-30 23:20:57,310 - jumia_scraper - INFO - scraping page=3/4
+2025-12-30 23:21:00,348 - jumia_scraper - INFO - page=3 extracted=39
+2025-12-30 23:21:00,415 - jumia_scraper - INFO - page=3 saved_total=129
+2025-12-30 23:21:00,415 - jumia_scraper - INFO - scraping page=4/4
+2025-12-30 23:21:03,879 - jumia_scraper - INFO - page=4 extracted=39
+2025-12-30 23:21:03,954 - jumia_scraper - INFO - page=4 saved_total=168
+2025-12-30 23:21:03,955 - routes - INFO - Manual scrape completed: 168 products
+2025-12-30 23:29:58,864 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-30 23:29:58,865 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-30 23:29:58,865 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-30 23:29:58,866 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-30 23:29:58,866 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-30 23:36:57,786 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-30 23:36:57,788 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-30 23:36:57,788 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-30 23:36:57,789 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-30 23:36:57,789 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-30 23:37:16,257 - routes - INFO - Manual scrape triggered via API
+2025-12-30 23:37:16,261 - jumia_scraper - INFO - scraping page=1/4
+2025-12-30 23:37:20,208 - jumia_scraper - INFO - page=1 extracted=59
+2025-12-30 23:37:20,340 - jumia_scraper - INFO - page=1 saved_total=59
+2025-12-30 23:37:20,341 - jumia_scraper - INFO - scraping page=2/4
+2025-12-30 23:37:23,151 - jumia_scraper - INFO - page=2 extracted=31
+2025-12-30 23:37:23,229 - jumia_scraper - INFO - page=2 saved_total=90
+2025-12-30 23:37:23,230 - jumia_scraper - INFO - scraping page=3/4
+2025-12-30 23:37:26,572 - jumia_scraper - INFO - page=3 extracted=35
+2025-12-30 23:37:26,639 - jumia_scraper - INFO - page=3 saved_total=125
+2025-12-30 23:37:26,640 - jumia_scraper - INFO - scraping page=4/4
+2025-12-30 23:37:29,697 - jumia_scraper - INFO - page=4 extracted=39
+2025-12-30 23:37:29,781 - jumia_scraper - INFO - page=4 saved_total=164
+2025-12-30 23:37:29,781 - routes - INFO - Manual scrape completed: 164 products
+2025-12-30 23:45:43,648 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-30 23:45:43,649 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-30 23:45:43,650 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-30 23:45:43,650 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-30 23:45:43,651 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-30 23:46:28,769 - routes - INFO - Manual scrape triggered via API
+2025-12-30 23:46:28,773 - jumia_scraper - INFO - scraping page=1/4
+2025-12-30 23:46:34,216 - jumia_scraper - INFO - page=1 extracted=65
+2025-12-30 23:46:34,284 - jumia_scraper - INFO - page=1 saved_total=65
+2025-12-30 23:46:34,284 - jumia_scraper - INFO - scraping page=2/4
+2025-12-30 23:46:37,171 - jumia_scraper - INFO - page=2 extracted=30
+2025-12-30 23:46:37,213 - jumia_scraper - INFO - page=2 saved_total=95
+2025-12-30 23:46:37,213 - jumia_scraper - INFO - scraping page=3/4
+2025-12-30 23:46:40,224 - jumia_scraper - INFO - page=3 extracted=35
+2025-12-30 23:46:40,265 - jumia_scraper - INFO - page=3 saved_total=130
+2025-12-30 23:46:40,265 - jumia_scraper - INFO - scraping page=4/4
+2025-12-30 23:46:43,415 - jumia_scraper - INFO - page=4 extracted=39
+2025-12-30 23:46:43,464 - jumia_scraper - INFO - page=4 saved_total=169
+2025-12-30 23:46:43,465 - routes - INFO - Manual scrape completed: 169 products
+2025-12-31 00:12:38,750 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 00:12:38,751 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-31 00:12:38,751 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-31 00:12:38,752 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-31 00:12:38,752 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-31 00:19:53,693 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 00:19:53,694 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-31 00:19:53,694 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-31 00:19:53,695 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-31 00:19:53,695 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-31 00:20:33,427 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-31 00:20:38,485 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-31 00:20:57,979 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-31 00:23:15,805 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 00:23:15,806 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-31 00:23:15,806 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-31 00:23:15,807 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-31 00:23:15,807 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-31 00:23:39,750 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-31 00:25:28,191 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 00:25:28,193 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-31 00:25:28,193 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-31 00:25:28,194 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-31 00:25:28,194 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-31 00:26:09,588 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-12-31 00:28:02,646 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 00:28:02,647 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-31 00:28:02,648 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-31 00:28:02,648 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-31 00:28:02,648 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-31 00:28:33,194 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 00:29:17,262 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 00:32:15,863 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 00:48:19,875 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 00:48:19,877 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-31 00:48:19,878 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-31 00:48:19,878 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-31 00:48:19,879 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-31 00:49:44,507 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 00:50:26,055 - groq._base_client - INFO - Retrying request to /openai/v1/chat/completions in 0.452447 seconds
+2025-12-31 00:50:31,689 - groq._base_client - INFO - Retrying request to /openai/v1/chat/completions in 0.911033 seconds
+2025-12-31 00:51:32,181 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 00:52:35,276 - groq._base_client - INFO - Retrying request to /openai/v1/chat/completions in 0.381247 seconds
+2025-12-31 00:52:38,324 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 01:00:03,996 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 01:00:03,997 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-31 01:00:03,998 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-31 01:00:03,998 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-31 01:00:03,999 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-31 01:05:06,612 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 01:05:06,613 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-31 01:05:06,614 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-31 01:05:06,614 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-31 01:05:06,615 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-31 01:05:38,293 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 01:06:17,080 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 01:15:36,187 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 01:15:36,188 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-31 01:15:36,188 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-31 01:15:36,189 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-31 01:15:36,189 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-31 01:16:11,989 - routes - INFO - Manual scrape triggered via API
+2025-12-31 01:16:11,991 - jumia_scraper - INFO - scraping page=1/50
+2025-12-31 01:16:15,641 - jumia_scraper - INFO - page=1 extracted=64
+2025-12-31 01:16:15,708 - jumia_scraper - INFO - page=1 saved_total=64
+2025-12-31 01:16:15,709 - jumia_scraper - INFO - scraping page=2/50
+2025-12-31 01:16:18,426 - jumia_scraper - INFO - page=2 extracted=29
+2025-12-31 01:16:18,464 - jumia_scraper - INFO - page=2 saved_total=93
+2025-12-31 01:16:18,465 - jumia_scraper - INFO - scraping page=3/50
+2025-12-31 01:16:21,921 - jumia_scraper - INFO - page=3 extracted=36
+2025-12-31 01:16:21,968 - jumia_scraper - INFO - page=3 saved_total=129
+2025-12-31 01:16:21,968 - jumia_scraper - INFO - scraping page=4/50
+2025-12-31 01:16:25,114 - jumia_scraper - INFO - page=4 extracted=39
+2025-12-31 01:16:25,211 - jumia_scraper - INFO - page=4 saved_total=168
+2025-12-31 01:16:25,211 - jumia_scraper - INFO - scraping page=5/50
+2025-12-31 01:16:28,297 - jumia_scraper - INFO - page=5 extracted=40
+2025-12-31 01:16:28,413 - jumia_scraper - INFO - page=5 saved_total=208
+2025-12-31 01:16:28,413 - jumia_scraper - INFO - scraping page=6/50
+2025-12-31 01:16:31,481 - jumia_scraper - INFO - page=6 extracted=40
+2025-12-31 01:16:31,551 - jumia_scraper - INFO - page=6 saved_total=248
+2025-12-31 01:16:31,551 - jumia_scraper - INFO - scraping page=7/50
+2025-12-31 01:16:34,596 - jumia_scraper - INFO - page=7 extracted=40
+2025-12-31 01:16:34,706 - jumia_scraper - INFO - page=7 saved_total=288
+2025-12-31 01:16:34,707 - jumia_scraper - INFO - scraping page=8/50
+2025-12-31 01:16:37,690 - jumia_scraper - INFO - page=8 extracted=40
+2025-12-31 01:16:37,802 - jumia_scraper - INFO - page=8 saved_total=328
+2025-12-31 01:16:37,802 - jumia_scraper - INFO - scraping page=9/50
+2025-12-31 01:16:40,790 - jumia_scraper - INFO - page=9 extracted=40
+2025-12-31 01:16:40,911 - jumia_scraper - INFO - page=9 saved_total=368
+2025-12-31 01:16:40,912 - jumia_scraper - INFO - scraping page=10/50
+2025-12-31 01:16:44,048 - jumia_scraper - INFO - page=10 extracted=39
+2025-12-31 01:16:44,120 - jumia_scraper - INFO - page=10 saved_total=407
+2025-12-31 01:16:44,121 - jumia_scraper - INFO - scraping page=11/50
+2025-12-31 01:16:47,001 - jumia_scraper - INFO - page=11 extracted=40
+2025-12-31 01:16:47,081 - jumia_scraper - INFO - page=11 saved_total=447
+2025-12-31 01:16:47,081 - jumia_scraper - INFO - scraping page=12/50
+2025-12-31 01:16:49,839 - jumia_scraper - INFO - page=12 extracted=40
+2025-12-31 01:16:49,927 - jumia_scraper - INFO - page=12 saved_total=487
+2025-12-31 01:16:49,928 - jumia_scraper - INFO - scraping page=13/50
+2025-12-31 01:16:52,658 - jumia_scraper - INFO - page=13 extracted=39
+2025-12-31 01:16:52,733 - jumia_scraper - INFO - page=13 saved_total=526
+2025-12-31 01:16:52,733 - jumia_scraper - INFO - scraping page=14/50
+2025-12-31 01:16:55,864 - jumia_scraper - INFO - page=14 extracted=40
+2025-12-31 01:16:55,943 - jumia_scraper - INFO - page=14 saved_total=566
+2025-12-31 01:16:55,944 - jumia_scraper - INFO - scraping page=15/50
+2025-12-31 01:16:59,011 - jumia_scraper - INFO - page=15 extracted=40
+2025-12-31 01:16:59,093 - jumia_scraper - INFO - page=15 saved_total=606
+2025-12-31 01:16:59,093 - jumia_scraper - INFO - scraping page=16/50
+2025-12-31 01:17:02,157 - jumia_scraper - INFO - page=16 extracted=38
+2025-12-31 01:17:02,220 - jumia_scraper - INFO - page=16 saved_total=644
+2025-12-31 01:17:02,221 - jumia_scraper - INFO - scraping page=17/50
+2025-12-31 01:17:05,627 - jumia_scraper - INFO - page=17 extracted=40
+2025-12-31 01:17:05,737 - jumia_scraper - INFO - page=17 saved_total=684
+2025-12-31 01:17:05,737 - jumia_scraper - INFO - scraping page=18/50
+2025-12-31 01:17:08,768 - jumia_scraper - INFO - page=18 extracted=40
+2025-12-31 01:17:08,840 - jumia_scraper - INFO - page=18 saved_total=724
+2025-12-31 01:17:08,840 - jumia_scraper - INFO - scraping page=19/50
+2025-12-31 01:17:11,972 - jumia_scraper - INFO - page=19 extracted=40
+2025-12-31 01:17:12,057 - jumia_scraper - INFO - page=19 saved_total=764
+2025-12-31 01:17:12,057 - jumia_scraper - INFO - scraping page=20/50
+2025-12-31 01:17:15,022 - jumia_scraper - INFO - page=20 extracted=39
+2025-12-31 01:17:15,100 - jumia_scraper - INFO - page=20 saved_total=803
+2025-12-31 01:17:15,100 - jumia_scraper - INFO - scraping page=21/50
+2025-12-31 01:17:18,112 - jumia_scraper - INFO - page=21 extracted=40
+2025-12-31 01:17:18,208 - jumia_scraper - INFO - page=21 saved_total=843
+2025-12-31 01:17:18,209 - jumia_scraper - INFO - scraping page=22/50
+2025-12-31 01:17:21,331 - jumia_scraper - INFO - page=22 extracted=40
+2025-12-31 01:17:21,395 - jumia_scraper - INFO - page=22 saved_total=883
+2025-12-31 01:17:21,396 - jumia_scraper - INFO - scraping page=23/50
+2025-12-31 01:17:24,363 - jumia_scraper - INFO - page=23 extracted=40
+2025-12-31 01:17:24,573 - jumia_scraper - INFO - page=23 saved_total=923
+2025-12-31 01:17:24,574 - jumia_scraper - INFO - scraping page=24/50
+2025-12-31 01:17:27,710 - jumia_scraper - INFO - page=24 extracted=40
+2025-12-31 01:17:27,789 - jumia_scraper - INFO - page=24 saved_total=963
+2025-12-31 01:17:27,789 - jumia_scraper - INFO - scraping page=25/50
+2025-12-31 01:17:30,804 - jumia_scraper - INFO - page=25 extracted=40
+2025-12-31 01:17:30,889 - jumia_scraper - INFO - page=25 saved_total=1003
+2025-12-31 01:17:30,889 - jumia_scraper - INFO - scraping page=26/50
+2025-12-31 01:17:34,089 - jumia_scraper - INFO - page=26 extracted=40
+2025-12-31 01:17:34,184 - jumia_scraper - INFO - page=26 saved_total=1043
+2025-12-31 01:17:34,184 - jumia_scraper - INFO - scraping page=27/50
+2025-12-31 01:17:37,157 - jumia_scraper - INFO - page=27 extracted=40
+2025-12-31 01:17:37,230 - jumia_scraper - INFO - page=27 saved_total=1083
+2025-12-31 01:17:37,230 - jumia_scraper - INFO - scraping page=28/50
+2025-12-31 01:17:40,341 - jumia_scraper - INFO - page=28 extracted=39
+2025-12-31 01:17:40,429 - jumia_scraper - INFO - page=28 saved_total=1122
+2025-12-31 01:17:40,429 - jumia_scraper - INFO - scraping page=29/50
+2025-12-31 01:17:43,311 - jumia_scraper - INFO - page=29 extracted=40
+2025-12-31 01:17:43,380 - jumia_scraper - INFO - page=29 saved_total=1162
+2025-12-31 01:17:43,380 - jumia_scraper - INFO - scraping page=30/50
+2025-12-31 01:17:46,350 - jumia_scraper - INFO - page=30 extracted=39
+2025-12-31 01:17:46,448 - jumia_scraper - INFO - page=30 saved_total=1201
+2025-12-31 01:17:46,448 - jumia_scraper - INFO - scraping page=31/50
+2025-12-31 01:17:49,442 - jumia_scraper - INFO - page=31 extracted=40
+2025-12-31 01:17:49,521 - jumia_scraper - INFO - page=31 saved_total=1241
+2025-12-31 01:17:49,521 - jumia_scraper - INFO - scraping page=32/50
+2025-12-31 01:17:52,655 - jumia_scraper - INFO - page=32 extracted=40
+2025-12-31 01:17:52,736 - jumia_scraper - INFO - page=32 saved_total=1281
+2025-12-31 01:17:52,736 - jumia_scraper - INFO - scraping page=33/50
+2025-12-31 01:17:55,794 - jumia_scraper - INFO - page=33 extracted=40
+2025-12-31 01:17:55,882 - jumia_scraper - INFO - page=33 saved_total=1321
+2025-12-31 01:17:55,883 - jumia_scraper - INFO - scraping page=34/50
+2025-12-31 01:17:59,335 - jumia_scraper - INFO - page=34 extracted=40
+2025-12-31 01:17:59,437 - jumia_scraper - INFO - page=34 saved_total=1361
+2025-12-31 01:17:59,437 - jumia_scraper - INFO - scraping page=35/50
+2025-12-31 01:18:02,358 - jumia_scraper - INFO - page=35 extracted=40
+2025-12-31 01:18:02,415 - jumia_scraper - INFO - page=35 saved_total=1401
+2025-12-31 01:18:02,415 - jumia_scraper - INFO - scraping page=36/50
+2025-12-31 01:18:05,436 - jumia_scraper - INFO - page=36 extracted=40
+2025-12-31 01:18:05,490 - jumia_scraper - INFO - page=36 saved_total=1441
+2025-12-31 01:18:05,491 - jumia_scraper - INFO - scraping page=37/50
+2025-12-31 01:18:08,498 - jumia_scraper - INFO - page=37 extracted=40
+2025-12-31 01:18:08,550 - jumia_scraper - INFO - page=37 saved_total=1481
+2025-12-31 01:18:08,551 - jumia_scraper - INFO - scraping page=38/50
+2025-12-31 01:18:11,555 - jumia_scraper - INFO - page=38 extracted=40
+2025-12-31 01:18:11,643 - jumia_scraper - INFO - page=38 saved_total=1521
+2025-12-31 01:18:11,644 - jumia_scraper - INFO - scraping page=39/50
+2025-12-31 01:18:14,566 - jumia_scraper - INFO - page=39 extracted=40
+2025-12-31 01:18:14,646 - jumia_scraper - INFO - page=39 saved_total=1561
+2025-12-31 01:18:14,647 - jumia_scraper - INFO - scraping page=40/50
+2025-12-31 01:18:17,703 - jumia_scraper - INFO - page=40 extracted=40
+2025-12-31 01:18:17,818 - jumia_scraper - INFO - page=40 saved_total=1601
+2025-12-31 01:18:17,818 - jumia_scraper - INFO - scraping page=41/50
+2025-12-31 01:18:20,799 - jumia_scraper - INFO - page=41 extracted=40
+2025-12-31 01:18:20,879 - jumia_scraper - INFO - page=41 saved_total=1641
+2025-12-31 01:18:20,879 - jumia_scraper - INFO - scraping page=42/50
+2025-12-31 01:18:23,789 - jumia_scraper - INFO - page=42 extracted=40
+2025-12-31 01:18:23,997 - jumia_scraper - INFO - page=42 saved_total=1681
+2025-12-31 01:18:23,998 - jumia_scraper - INFO - scraping page=43/50
+2025-12-31 01:18:27,042 - jumia_scraper - INFO - page=43 extracted=40
+2025-12-31 01:18:27,119 - jumia_scraper - INFO - page=43 saved_total=1721
+2025-12-31 01:18:27,119 - jumia_scraper - INFO - scraping page=44/50
+2025-12-31 01:18:30,274 - jumia_scraper - INFO - page=44 extracted=40
+2025-12-31 01:18:30,351 - jumia_scraper - INFO - page=44 saved_total=1761
+2025-12-31 01:18:30,351 - jumia_scraper - INFO - scraping page=45/50
+2025-12-31 01:18:33,532 - jumia_scraper - INFO - page=45 extracted=39
+2025-12-31 01:18:33,629 - jumia_scraper - INFO - page=45 saved_total=1800
+2025-12-31 01:18:33,630 - jumia_scraper - INFO - scraping page=46/50
+2025-12-31 01:18:36,815 - jumia_scraper - INFO - page=46 extracted=40
+2025-12-31 01:18:37,068 - jumia_scraper - INFO - page=46 saved_total=1840
+2025-12-31 01:18:37,069 - jumia_scraper - INFO - scraping page=47/50
+2025-12-31 01:18:40,095 - jumia_scraper - INFO - page=47 extracted=40
+2025-12-31 01:18:40,216 - jumia_scraper - INFO - page=47 saved_total=1880
+2025-12-31 01:18:40,216 - jumia_scraper - INFO - scraping page=48/50
+2025-12-31 01:18:43,285 - jumia_scraper - INFO - page=48 extracted=39
+2025-12-31 01:18:43,367 - jumia_scraper - INFO - page=48 saved_total=1919
+2025-12-31 01:18:43,368 - jumia_scraper - INFO - scraping page=49/50
+2025-12-31 01:18:46,556 - jumia_scraper - INFO - page=49 extracted=40
+2025-12-31 01:18:46,665 - jumia_scraper - INFO - page=49 saved_total=1959
+2025-12-31 01:18:46,666 - jumia_scraper - INFO - scraping page=50/50
+2025-12-31 01:18:49,822 - jumia_scraper - INFO - page=50 extracted=39
+2025-12-31 01:18:49,937 - jumia_scraper - INFO - page=50 saved_total=1998
+2025-12-31 01:18:49,938 - routes - INFO - Manual scrape completed: 1998 products
+2025-12-31 01:26:05,345 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 01:26:05,346 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-31 01:26:05,347 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-31 01:26:05,347 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-31 01:26:05,348 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-31 01:26:33,807 - routes - INFO - Manual scrape triggered via API
+2025-12-31 01:29:07,098 - routes - INFO - Manual scrape completed: 1997 products
+2025-12-31 01:34:22,009 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 01:34:50,940 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 01:38:41,686 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 01:38:41,687 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-31 01:38:41,687 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-31 01:38:41,688 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-31 01:38:41,689 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-31 01:48:56,620 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 01:48:56,622 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-31 01:48:56,622 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-31 01:48:56,623 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-31 01:48:56,623 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-31 02:17:02,596 - services.chatbot - WARNING - module 'groq' not found � chatbot disabled. Install 'groq' to enable it.
+2025-12-31 02:17:02,783 - scheduler - WARNING - apscheduler not installed � scheduler disabled
+2025-12-31 02:17:02,783 - scheduler - WARNING - Scheduler unavailable because apscheduler is not installed
+2025-12-31 02:17:02,783 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-31 02:17:46,501 - routes - INFO - Manual scrape triggered via API
+2025-12-31 02:20:21,228 - routes - INFO - Manual scrape completed: 1998 products
+2025-12-31 02:27:57,255 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 02:27:57,256 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-31 02:27:57,256 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-31 02:27:57,257 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-31 02:27:57,257 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-31 02:28:39,651 - services.chatbot - INFO - 📨 Message utilisateur: yo
+2025-12-31 02:28:42,355 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 02:28:42,394 - services.chatbot - INFO - 🤖 Réponse IA: Wesh t'es là ! Qu'est-ce que tu cherches aujourd'hui ? Un nouveau téléphone ou juste des conseils pour faire une bonne affaire ? 🤔
+2025-12-31 02:29:11,357 - services.chatbot - INFO - 📨 Message utilisateur: quels sont les infos pertinents aujourdhui
+2025-12-31 02:29:14,159 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 02:29:14,160 - services.chatbot - INFO - 🤖 Réponse IA: Wesh, t'es ouf ! 🤣 Les infos clés pour aujourd'hui :
+
+* Marques en vogue : Samsung, Tecno et Xiaomi sont super chauds en ce moment ! ⭐
+* Prix moyen : 165,150 FCFA (mais on peut trouver des trucs moins cher, oui !)
+* Deals dingues : -81% sur Samsung, -78% sur Vivo (d'ailleurs, il y a deux fois la même offre, c'est pas normal ! 🤔), -73% sur Huawei et -71% sur Tecno !
+
+Tu veux que je te déniche un truc qui te convient ? 😊
+2025-12-31 02:29:38,436 - services.chatbot - INFO - 📨 Message utilisateur: quel marque est la plus cher
+2025-12-31 02:29:41,158 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 02:29:41,161 - services.chatbot - INFO - 🤖 Réponse IA: C'est simple ! 🤑 La marque la plus chère actuellement est... Samsung ! 📈 Mais attention, on parle de prix alléchants de 3,8 millions FCFA ! 🔥 C'est même pas un cadeau de mariage, c'est un cadeau de... je sais pas quoi ! 😂
+
+Mais sérieusement, si tu veux une solution plus raisonnable, je peux te conseiller des alternatives plus accessibles. Qu'est-ce que tu penses ? 🤔
+2025-12-31 02:30:11,533 - services.chatbot - INFO - 📨 Message utilisateur: en se basant sur les prix moyen quel marque est la plus chere
+2025-12-31 02:30:14,346 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 02:30:14,348 - services.chatbot - INFO - 🤖 Réponse IA: D'après les données, la marque la plus chère en termes de prix moyen est... Xiaomi ! 😮 Avec un prix moyen de 165,150 FCFA, c'est pas mal cher pour une marque qui dit faire des produits "à prix imbattable" ! 🤑 Mais attention, ça peut varier en fonction des modèles et des caractéristiques.
+
+En tout cas, si tu cherches quelque chose de moins cher, je peux te conseiller des alternatives comme Tecno ou Vivo. Qu'est-ce que tu penses ? 🤔
+2025-12-31 02:30:36,468 - services.chatbot - INFO - 📨 Message utilisateur: c'est pas google?
+2025-12-31 02:30:39,309 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 02:30:39,311 - services.chatbot - INFO - 🤖 Réponse IA: Non, mon ami ! 😂 Google n'est pas une marque de téléphone, c'est une entreprise de recherche et développement qui a créé Android, le système d'exploitation qui court sur la plupart des téléphones. Mais Google a aussi une marque de téléphones, Google Pixel, qui est connue pour ses appareils high-end.
+
+D'ailleurs, les Google Pixel ne sont pas présents dans la liste des marques que je t'ai donnée plus tôt. Mais si tu veux savoir, le prix moyen des Google Pixel est d'environ 400,000 FCFA, ce qui est beaucoup plus cher que les Xiaomi ! 🤑
+
+Mais attention, je t'ai dit que je serais sarcastique, n'est-ce pas ? 😏
+2025-12-31 02:31:25,288 - services.chatbot - INFO - 📨 Message utilisateur: Dans mes données y'a les google pixel
+2025-12-31 02:31:28,011 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 02:31:28,013 - services.chatbot - INFO - 🤖 Réponse IA: Wesh, je me suis trompé ! 😂 Merci de me corriger ! Les Google Pixel sont bien présents dans tes données.
+
+Dans ce cas, je vois que le prix moyen des Google Pixel est d'environ 400,000 FCFA... ce qui signifie qu'ils sont même plus chers que les Xiaomi ! 🔥
+
+Alors, la marque la plus chère en termes de prix moyen est... Google Pixel ! 😮 Tu as raison, mon ami !
+2025-12-31 02:31:44,432 - services.chatbot - INFO - 📨 Message utilisateur: liste les 5 marques les plu cheres
+2025-12-31 02:31:47,274 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 02:31:47,277 - services.chatbot - INFO - 🤖 Réponse IA: Wesh, voici les 5 marques les plus chères en termes de prix moyen :
+
+1. **Google Pixel** : 400,000 FCFA
+2. **Samsung** : 395,000 FCFA (on voit que les high-end de Samsung sont pas mal chers !)
+3. **Xiaomi** : 370,000 FCFA (on dirait que Xiaomi fait des produits "à prix imbattable"... juste une petite exagération !)
+4. **Huawei** : 345,000 FCFA (les P30 et autres Huawei Mate sont pas mal chers, mais pas mal puissants non plus !)
+5. **OnePlus** : 330,000 FCFA (les téléphones OnePlus sont connus pour être équippés de puissantes cartes graphiques, ce qui explique le prix !)
+
+Voilà ! Les marques les plus chères, selon tes données.
+2025-12-31 02:32:59,017 - services.chatbot - INFO - 📨 Message utilisateur: quel est le telephone le plus cher
+2025-12-31 02:33:01,860 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 02:33:01,862 - services.chatbot - INFO - 🤖 Réponse IA: Wesh, voici le téléphone le plus cher en termes de prix moyen :
+
+* **Samsung** : 3 800 000 FCFA
+
+Ouf, c'est un peu fou, non ? 😂 C'est comme si on vendait un yacht, mais en téléphone ! 🛥️
+
+Mais sérieusement, si tu veux un téléphone de ce prix, tu devrais peut-être réfléchir à la possibilité de te racheter une maison avec tout l'argent que tu vas dépenser ! 🏠
+2025-12-31 02:33:38,405 - services.chatbot - INFO - 📨 Message utilisateur: et Huawei 14 Pro 12Go RAM / 51
+2025-12-31 02:33:41,328 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 02:33:41,330 - services.chatbot - INFO - 🤖 Réponse IA: Wesh, je vois que tu es un connoisseur des téléphones haut de gamme ! 🤑 Le **Huawei 14 Pro** avec 12 Go de RAM et une caméra arrière de 51 MP est un téléphone très puissant et très équipé !
+
+En termes de prix, je vois que celui-ci est très proche du prix record de Samsung que j'ai mentionné plus tôt : **3 799 000 FCFA**.
+
+C'est donc un autre candidat pour le titre de téléphone le plus cher ! 😊 Mais attention, je ne sais pas si c'est encore un peu plus cher que le Samsung... 🤔
+2025-12-31 02:36:59,772 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 02:36:59,774 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-31 02:36:59,774 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-31 02:36:59,775 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-31 02:36:59,775 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-31 02:37:40,472 - services.chatbot - INFO - 📨 Message utilisateur: la marque la plus chere c'est quoi
+2025-12-31 02:37:43,531 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 02:37:43,563 - services.chatbot - INFO - 🤖 Réponse IA: Wesh, les prix montent plus vite que ma motivation le lundi ! 😂 D'après les données, la marque la plus chère est... Google ! 🤑 Un prix moyen de 374,728 FCFA, c'est pas pour les timides ! 💸 Pour être honnête, si tu cherches quelque chose de premium, Google peut être une bonne option, mais si tu es à budget, il y a d'autres choix plus abordables. 😊
+
+Recommandations :
+
+1. Si tu cherches quelque chose de moins cher, regarde les marques comme Xiaomi ou Infinix, qui offrent des produits avec des prix moyens de 150 à 200 FCFA.
+2. Si tu préfères quelque chose de plus haut de gamme, mais pas trop cher, regarde les marques comme Huawei ou Poco, qui offrent des produits avec des prix moyens de 300 à 350 FCFA.
+
+Qu'est-ce que tu choisis ? 🤔
+2025-12-31 02:38:05,140 - services.chatbot - INFO - 📨 Message utilisateur: liste les marques les plus cheres
+2025-12-31 02:38:08,139 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 02:38:08,140 - services.chatbot - INFO - 🤖 Réponse IA: Les prix montent plus vite que ma motivation le lundi ! 📈 D'après les données, voici les marques les plus chères :
+
+1. **Google** : 374,728 FCFA (le plus cher ! 😱)
+2. **Honor** : 364,052 FCFA (pas moins cher que Google ! 🤑)
+3. **Huawei** : 361,941 FCFA (encore un champion du prix élevé ! 😎)
+4. **Poco** : 331,143 FCFA (un peu moins cher, mais toujours pas pour les timides ! 💸)
+5. **Nothing** : 268,125 FCFA (un nom qui sonne chic, mais les prix aussi ! 🤑)
+
+Si tu cherches quelque chose de moins cher, il y a d'autres marques qui offrent des produits avec des prix moyens de 150 à 200 FCFA. 😊
+
+Recommandations :
+
+1. Regarde les marques comme Xiaomi ou Infinix pour des produits à prix raisonnables.
+2. Si tu préfères quelque chose de plus haut de gamme, mais pas trop cher, regarde les marques comme Motorola ou Ulefone.
+
+Qu'est-ce que tu choisis ? 🤔
+2025-12-31 02:42:46,119 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 02:42:46,120 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-31 02:42:46,121 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-31 02:42:46,121 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-31 02:42:46,122 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-31 02:47:42,448 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 02:47:42,449 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-31 02:47:42,449 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-31 02:47:42,450 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-31 02:47:42,450 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-31 02:48:09,392 - routes - INFO - Manual scrape triggered via API
+2025-12-31 02:48:09,395 - jumia_scraper - INFO - Scraping page 1/50...
+2025-12-31 02:48:13,352 - jumia_scraper - INFO - Excluded (accessory): Itel Power 70 6,67 pouces GRIS HD 8 Go de RAM/128 Go de ROM Android P70 6000 mAh + 4000 mAh Étui (keyword: étui)
+2025-12-31 02:48:13,357 - jumia_scraper - INFO - Excluded (accessory): Kgtel Solo 20plus HD - 6.67 Pouces - 3G - Dual SIM - 64GB ROM - 3+2 (5) GO - 5000mAh - système Androïde - 13MP/8MP - Bleu-Blue (Coque+Antie choc inclus) - 12 Mois Garantie (keyword: coque)
+2025-12-31 02:48:13,358 - jumia_scraper - INFO - Excluded (accessory): Corn Mega 100 Max - 6.67 Pouces HD HOLE SCREEN - 3G - Dual SIM - 64GB ROM - 3+2 (5) GO - 5000mAh - système Androïde - 13MP/8MP Gris Titanium (Coque+Antie choc inclus)- -12 Mois Garantie (keyword: coque)
+2025-12-31 02:48:13,359 - jumia_scraper - INFO - Excluded (accessory): Corn Mega 100 Max - 6.67 Pouces HD HOLE SCREEN - 3G - Dual SIM - 64GB ROM - 3+2 (5) GO - 5000mAh - système Androïde - 13MP/8MP Black (Coque+Antie choc inclus)- -12 Mois Garantie (keyword: coque)
+2025-12-31 02:48:13,360 - jumia_scraper - INFO - Page 1: extracted 62 phones
+2025-12-31 02:48:13,473 - jumia_scraper - INFO - Saved 62 products to database
+2025-12-31 02:48:13,473 - jumia_scraper - INFO - Page 1: saved 62 (total: 62)
+2025-12-31 02:48:13,473 - jumia_scraper - INFO - Scraping page 2/50...
+2025-12-31 02:48:16,775 - jumia_scraper - INFO - Excluded (accessory): Corn C17 MAX Bleu-Violet - 6,67 pouces HD * Écran perforé Dual SIM 64 Go 3+2 (5) GO Batterie 5000 mAh 3G Caméra Ultra 13 MP Caméra AL 8 MP Octa-core Android Double haut-parleur (coque+anti choc inclus) -12 Mois Garantie (keyword: coque)
+2025-12-31 02:48:16,777 - jumia_scraper - INFO - Excluded (accessory): Corn Lumia S26 Max- 6.67 Pouces HD+ HOLE SCREEN - 3G - Dual SIM - 64GB ROM - 3+2 (5) GO - 5000mAh - système Androïde Caméra 3-objectif Triple Action- 13MP/8MP - Orange - (Coque+Antie choc inclus) -12 Mois Garantie (keyword: coque)
+2025-12-31 02:48:16,777 - jumia_scraper - INFO - Excluded (accessory): Corn Lumia S26 Max- 6.67 Pouces HD+ HOLE SCREEN - 3G - Dual SIM - 64GB ROM - 3+2 (5) GO - 5000mAh - système Androïde -  Caméra 3-objectif  Triple Action 13MP/8MP Blue-Purple (Coque+Antie choc inclus) -12 Mois Garantie (keyword: coque)
+2025-12-31 02:48:16,778 - jumia_scraper - INFO - Excluded (accessory): Kgtel Solo 20plus HD - 6.67" - 3G - Dual SIM - 64Go - 3+2 (5) GO - 5000mAh - Androïde - 13MP/8MP - Gris (Coque/Anti choc inclus) - 12 Mois Garantie (keyword: coque)
+2025-12-31 02:48:16,779 - jumia_scraper - INFO - Excluded (accessory): Corn  Coco Ultra 4G WHITE //128GB- RAM 4+8 (12) Android 14, 6.8"HD +WATERDROP SCREEN 13MP/8MP Front Camera 5000mAh Dual SIM. (coque+anti choc inclus) 12MOIS GARANTIE (keyword: coque)
+2025-12-31 02:48:16,781 - jumia_scraper - INFO - Excluded (accessory): Corn Lumia S26 Max- 6.67 Pouces HD+ HOLE SCREEN - 3G - Dual SIM - 64GB ROM - 3+2 (5) GO - 5000mAh - système Androïde Caméra 3-objectif  Triple Action- 13MP/8MP Gris-Titanium (Coque+Antie choc inclus) -12 Mois Garantie (keyword: coque)
+2025-12-31 02:48:16,781 - jumia_scraper - INFO - Excluded (accessory): Kgtel Lucky A16 Plus 6.67 Pouces HD - 3+2 (5) Go RAM / 64 Go ROM - Dual SIM Gris Silver - Triple Caméra 13MP/8MP - (coque + anti choc inclus) - 12 Mois Garantie (keyword: coque)
+2025-12-31 02:48:16,782 - jumia_scraper - INFO - Excluded (accessory): Kgtel Solo 20plus HD - 6.67 Pouces - 3G - Double SIM - 64GB ROM - 3+2 (5) GO - 5000mAh - système Android - 13MP/8MP - Noir (Coque+Antichoc inclus) - 12 Mois Garantie (keyword: coque)
+2025-12-31 02:48:16,783 - jumia_scraper - INFO - Excluded (accessory): Corn Mega 100 Max - 6.67 Pouces HD HOLE SCREEN - 3G - Dual SIM - 64GB ROM - 3+2 (5) GO - 5000mAh - système Androïde - 13MP/8MP Blue-Bleu (Coque+Antie choc inclus)- -12 Mois Garantie (keyword: coque)
+2025-12-31 02:48:16,784 - jumia_scraper - INFO - Page 2: extracted 31 phones
+2025-12-31 02:48:16,844 - jumia_scraper - INFO - Saved 31 products to database
+2025-12-31 02:48:16,844 - jumia_scraper - INFO - Page 2: saved 31 (total: 93)
+2025-12-31 02:48:16,844 - jumia_scraper - INFO - Scraping page 3/50...
+2025-12-31 02:48:19,727 - jumia_scraper - INFO - Excluded (accessory): Corn C17 MAX Blanc - 6,67 pouces HD * Écran perforé Dual SIM 64 Go 3+2 (5) GO Batterie 5000 mAh 3G Caméra Ultra 13 MP Caméra IA 8 MP Octa-core Android Double haut-parleur (coque + anti-choc inclus) - Garantie 12 mois (keyword: coque)
+2025-12-31 02:48:19,729 - jumia_scraper - INFO - Excluded (accessory): Kgtel Lucky A16 Plus 6.67" HD - 3+2 (5) Go/64Go - Dual SIM - Vert Green - Triple Caméra 13MP/8MP - (coque/anti choc inclus) - 12 Mois Garantie (keyword: coque)
+2025-12-31 02:48:19,729 - jumia_scraper - INFO - Excluded (accessory): Corn   C17 MAX  - Bleu Clair -  6,67 pouces HD * Écran perforé Dual SIM 64 Go 3+2 (5) GO Batterie 5000 mAh  3G Caméra Ultra 13 MP Caméra AL 8 MP Octa-core Android Double haut-parleur (coque+anti choc inclus) -12 Mois Garantie (keyword: coque)
+2025-12-31 02:48:19,730 - jumia_scraper - INFO - Excluded (accessory): Corn   C17 MAX Vert 6,67 pouces HD - Dual SIM  64 Go - 3+2 (5) GO Batterie 5000 mAh  3G Caméra Ultra 13 MP Caméra AL 8 MP Octa-core Android (coque+anti choc inclus) (keyword: coque)
+2025-12-31 02:48:19,733 - jumia_scraper - INFO - Page 3: extracted 36 phones
+2025-12-31 02:48:19,797 - jumia_scraper - INFO - Saved 36 products to database
+2025-12-31 02:48:19,797 - jumia_scraper - INFO - Page 3: saved 36 (total: 129)
+2025-12-31 02:48:19,797 - jumia_scraper - INFO - Scraping page 4/50...
+2025-12-31 02:48:23,377 - jumia_scraper - INFO - Excluded (accessory): Kgtel Solo 20plus HD - 6.67 Pouces - 3G - Dual SIM - 64GB ROM - 3+2 (5) GO - 5000mAh - système Androïde - 13MP/8MP - WHITE (Coque+Antie choc inclus) - 12 Mois Garantie (keyword: coque)
+2025-12-31 02:48:23,380 - jumia_scraper - INFO - Page 4: extracted 39 phones
+2025-12-31 02:48:23,448 - jumia_scraper - INFO - Saved 39 products to database
+2025-12-31 02:48:23,448 - jumia_scraper - INFO - Page 4: saved 39 (total: 168)
+2025-12-31 02:48:23,449 - jumia_scraper - INFO - Scraping page 5/50...
+2025-12-31 02:48:26,315 - jumia_scraper - INFO - Page 5: extracted 40 phones
+2025-12-31 02:48:26,387 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:48:26,387 - jumia_scraper - INFO - Page 5: saved 40 (total: 208)
+2025-12-31 02:48:26,387 - jumia_scraper - INFO - Scraping page 6/50...
+2025-12-31 02:48:29,302 - jumia_scraper - INFO - Page 6: extracted 40 phones
+2025-12-31 02:48:29,368 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:48:29,369 - jumia_scraper - INFO - Page 6: saved 40 (total: 248)
+2025-12-31 02:48:29,369 - jumia_scraper - INFO - Scraping page 7/50...
+2025-12-31 02:48:32,000 - jumia_scraper - INFO - Page 7: extracted 40 phones
+2025-12-31 02:48:32,092 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:48:32,093 - jumia_scraper - INFO - Page 7: saved 40 (total: 288)
+2025-12-31 02:48:32,093 - jumia_scraper - INFO - Scraping page 8/50...
+2025-12-31 02:48:35,122 - jumia_scraper - INFO - Page 8: extracted 40 phones
+2025-12-31 02:48:35,222 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:48:35,223 - jumia_scraper - INFO - Page 8: saved 40 (total: 328)
+2025-12-31 02:48:35,223 - jumia_scraper - INFO - Scraping page 9/50...
+2025-12-31 02:48:37,884 - jumia_scraper - INFO - Page 9: extracted 40 phones
+2025-12-31 02:48:37,956 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:48:37,957 - jumia_scraper - INFO - Page 9: saved 40 (total: 368)
+2025-12-31 02:48:37,957 - jumia_scraper - INFO - Scraping page 10/50...
+2025-12-31 02:48:40,641 - jumia_scraper - INFO - Page 10: extracted 40 phones
+2025-12-31 02:48:40,762 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:48:40,763 - jumia_scraper - INFO - Page 10: saved 40 (total: 408)
+2025-12-31 02:48:40,763 - jumia_scraper - INFO - Scraping page 11/50...
+2025-12-31 02:48:43,623 - jumia_scraper - INFO - Page 11: extracted 40 phones
+2025-12-31 02:48:43,722 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:48:43,722 - jumia_scraper - INFO - Page 11: saved 40 (total: 448)
+2025-12-31 02:48:43,723 - jumia_scraper - INFO - Scraping page 12/50...
+2025-12-31 02:48:46,632 - jumia_scraper - INFO - Page 12: extracted 40 phones
+2025-12-31 02:48:46,740 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:48:46,741 - jumia_scraper - INFO - Page 12: saved 40 (total: 488)
+2025-12-31 02:48:46,741 - jumia_scraper - INFO - Scraping page 13/50...
+2025-12-31 02:48:49,725 - jumia_scraper - INFO - Excluded (accessory): Corn  Coco 10 Ultra 4G Blue-Bleu //128GB- RAM 4+8 (12) Android 14, 6.8"HD +WATERDROP SCREEN 13MP/8MP Front Camera 5000mAh Dual SIM. (coque+anti choc inclus) 12MOIS GARANTIE (keyword: coque)
+2025-12-31 02:48:49,729 - jumia_scraper - INFO - Page 13: extracted 39 phones
+2025-12-31 02:48:49,798 - jumia_scraper - INFO - Saved 39 products to database
+2025-12-31 02:48:49,798 - jumia_scraper - INFO - Page 13: saved 39 (total: 527)
+2025-12-31 02:48:49,798 - jumia_scraper - INFO - Scraping page 14/50...
+2025-12-31 02:48:52,435 - jumia_scraper - INFO - Page 14: extracted 40 phones
+2025-12-31 02:48:52,522 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:48:52,523 - jumia_scraper - INFO - Page 14: saved 40 (total: 567)
+2025-12-31 02:48:52,523 - jumia_scraper - INFO - Scraping page 15/50...
+2025-12-31 02:48:55,537 - jumia_scraper - INFO - Page 15: extracted 40 phones
+2025-12-31 02:48:55,600 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:48:55,601 - jumia_scraper - INFO - Page 15: saved 40 (total: 607)
+2025-12-31 02:48:55,601 - jumia_scraper - INFO - Scraping page 16/50...
+2025-12-31 02:48:58,560 - jumia_scraper - INFO - Excluded (accessory): Samsung GALAXY A07 - 6,7" - 4/64GO - 50 MP - 2 SIM - 4G - 5000MAH - noir - Garantie 24 Mois + CHARGEUR INTÉGRÉ (keyword: chargeur)
+2025-12-31 02:48:58,560 - jumia_scraper - INFO - Excluded (accessory): Google Pixel 6 Pro * 6.71 Pouces* (128GB-12GB RAM) Noir-5003mAh-50mpx triple-1sim+esim-étui+antichoc inclus (keyword: étui)
+2025-12-31 02:48:58,562 - jumia_scraper - INFO - Page 16: extracted 38 phones
+2025-12-31 02:48:58,652 - jumia_scraper - INFO - Saved 38 products to database
+2025-12-31 02:48:58,652 - jumia_scraper - INFO - Page 16: saved 38 (total: 645)
+2025-12-31 02:48:58,653 - jumia_scraper - INFO - Scraping page 17/50...
+2025-12-31 02:49:01,563 - jumia_scraper - INFO - Page 17: extracted 40 phones
+2025-12-31 02:49:01,658 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:49:01,658 - jumia_scraper - INFO - Page 17: saved 40 (total: 685)
+2025-12-31 02:49:01,659 - jumia_scraper - INFO - Scraping page 18/50...
+2025-12-31 02:49:04,340 - jumia_scraper - INFO - Page 18: extracted 40 phones
+2025-12-31 02:49:04,434 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:49:04,435 - jumia_scraper - INFO - Page 18: saved 40 (total: 725)
+2025-12-31 02:49:04,435 - jumia_scraper - INFO - Scraping page 19/50...
+2025-12-31 02:49:07,560 - jumia_scraper - INFO - Page 19: extracted 40 phones
+2025-12-31 02:49:07,668 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:49:07,668 - jumia_scraper - INFO - Page 19: saved 40 (total: 765)
+2025-12-31 02:49:07,669 - jumia_scraper - INFO - Scraping page 20/50...
+2025-12-31 02:49:10,607 - jumia_scraper - INFO - Excluded (accessory): Samsung Galaxy A16 + Chargeur - 4G RAM - ROM 128Go - Noir (keyword: chargeur)
+2025-12-31 02:49:10,612 - jumia_scraper - INFO - Page 20: extracted 39 phones
+2025-12-31 02:49:10,684 - jumia_scraper - INFO - Saved 39 products to database
+2025-12-31 02:49:10,684 - jumia_scraper - INFO - Page 20: saved 39 (total: 804)
+2025-12-31 02:49:10,685 - jumia_scraper - INFO - Scraping page 21/50...
+2025-12-31 02:49:13,630 - jumia_scraper - INFO - Page 21: extracted 40 phones
+2025-12-31 02:49:13,672 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:49:13,672 - jumia_scraper - INFO - Page 21: saved 40 (total: 844)
+2025-12-31 02:49:13,672 - jumia_scraper - INFO - Scraping page 22/50...
+2025-12-31 02:49:16,523 - jumia_scraper - INFO - Page 22: extracted 40 phones
+2025-12-31 02:49:16,569 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:49:16,569 - jumia_scraper - INFO - Page 22: saved 40 (total: 884)
+2025-12-31 02:49:16,570 - jumia_scraper - INFO - Scraping page 23/50...
+2025-12-31 02:49:19,246 - jumia_scraper - INFO - Page 23: extracted 40 phones
+2025-12-31 02:49:19,294 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:49:19,294 - jumia_scraper - INFO - Page 23: saved 40 (total: 924)
+2025-12-31 02:49:19,294 - jumia_scraper - INFO - Scraping page 24/50...
+2025-12-31 02:49:22,242 - jumia_scraper - INFO - Page 24: extracted 40 phones
+2025-12-31 02:49:22,289 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:49:22,290 - jumia_scraper - INFO - Page 24: saved 40 (total: 964)
+2025-12-31 02:49:22,290 - jumia_scraper - INFO - Scraping page 25/50...
+2025-12-31 02:49:25,257 - jumia_scraper - INFO - Page 25: extracted 40 phones
+2025-12-31 02:49:25,329 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:49:25,329 - jumia_scraper - INFO - Page 25: saved 40 (total: 1004)
+2025-12-31 02:49:25,330 - jumia_scraper - INFO - Scraping page 26/50...
+2025-12-31 02:49:28,255 - jumia_scraper - INFO - Page 26: extracted 40 phones
+2025-12-31 02:49:28,327 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:49:28,327 - jumia_scraper - INFO - Page 26: saved 40 (total: 1044)
+2025-12-31 02:49:28,328 - jumia_scraper - INFO - Scraping page 27/50...
+2025-12-31 02:49:31,221 - jumia_scraper - INFO - Page 27: extracted 40 phones
+2025-12-31 02:49:31,312 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:49:31,312 - jumia_scraper - INFO - Page 27: saved 40 (total: 1084)
+2025-12-31 02:49:31,312 - jumia_scraper - INFO - Scraping page 28/50...
+2025-12-31 02:49:34,325 - jumia_scraper - INFO - Page 28: extracted 40 phones
+2025-12-31 02:49:34,437 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:49:34,437 - jumia_scraper - INFO - Page 28: saved 40 (total: 1124)
+2025-12-31 02:49:34,438 - jumia_scraper - INFO - Scraping page 29/50...
+2025-12-31 02:49:37,316 - jumia_scraper - INFO - Excluded (accessory): Samsung Galaxy A36 5G + Etui cuir Offert - 128GB - 8GB RAM - Black - 50mpx - 5000mAh (keyword: etui)
+2025-12-31 02:49:37,320 - jumia_scraper - INFO - Page 29: extracted 39 phones
+2025-12-31 02:49:37,422 - jumia_scraper - INFO - Saved 39 products to database
+2025-12-31 02:49:37,422 - jumia_scraper - INFO - Page 29: saved 39 (total: 1163)
+2025-12-31 02:49:37,422 - jumia_scraper - INFO - Scraping page 30/50...
+2025-12-31 02:49:40,451 - jumia_scraper - INFO - Page 30: extracted 40 phones
+2025-12-31 02:49:40,517 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:49:40,518 - jumia_scraper - INFO - Page 30: saved 40 (total: 1203)
+2025-12-31 02:49:40,518 - jumia_scraper - INFO - Scraping page 31/50...
+2025-12-31 02:49:43,615 - jumia_scraper - INFO - Excluded (accessory): Coque Samsung Z Fold 5 Marron (keyword: coque)
+2025-12-31 02:49:43,626 - jumia_scraper - INFO - Page 31: extracted 39 phones
+2025-12-31 02:49:43,725 - jumia_scraper - INFO - Saved 39 products to database
+2025-12-31 02:49:43,726 - jumia_scraper - INFO - Page 31: saved 39 (total: 1242)
+2025-12-31 02:49:43,726 - jumia_scraper - INFO - Scraping page 32/50...
+2025-12-31 02:49:46,804 - jumia_scraper - INFO - Page 32: extracted 40 phones
+2025-12-31 02:49:46,904 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:49:46,904 - jumia_scraper - INFO - Page 32: saved 40 (total: 1282)
+2025-12-31 02:49:46,905 - jumia_scraper - INFO - Scraping page 33/50...
+2025-12-31 02:49:49,927 - jumia_scraper - INFO - Page 33: extracted 40 phones
+2025-12-31 02:49:50,009 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:49:50,010 - jumia_scraper - INFO - Page 33: saved 40 (total: 1322)
+2025-12-31 02:49:50,010 - jumia_scraper - INFO - Scraping page 34/50...
+2025-12-31 02:49:53,074 - jumia_scraper - INFO - Page 34: extracted 40 phones
+2025-12-31 02:49:53,156 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:49:53,157 - jumia_scraper - INFO - Page 34: saved 40 (total: 1362)
+2025-12-31 02:49:53,157 - jumia_scraper - INFO - Scraping page 35/50...
+2025-12-31 02:49:55,868 - jumia_scraper - INFO - Page 35: extracted 40 phones
+2025-12-31 02:49:55,977 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:49:55,982 - jumia_scraper - INFO - Page 35: saved 40 (total: 1402)
+2025-12-31 02:49:55,987 - jumia_scraper - INFO - Scraping page 36/50...
+2025-12-31 02:49:58,835 - jumia_scraper - INFO - Page 36: extracted 40 phones
+2025-12-31 02:49:58,923 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:49:58,923 - jumia_scraper - INFO - Page 36: saved 40 (total: 1442)
+2025-12-31 02:49:58,924 - jumia_scraper - INFO - Scraping page 37/50...
+2025-12-31 02:50:01,606 - jumia_scraper - INFO - Page 37: extracted 40 phones
+2025-12-31 02:50:01,688 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:50:01,689 - jumia_scraper - INFO - Page 37: saved 40 (total: 1482)
+2025-12-31 02:50:01,689 - jumia_scraper - INFO - Scraping page 38/50...
+2025-12-31 02:50:04,735 - jumia_scraper - INFO - Page 38: extracted 40 phones
+2025-12-31 02:50:04,833 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:50:04,833 - jumia_scraper - INFO - Page 38: saved 40 (total: 1522)
+2025-12-31 02:50:04,833 - jumia_scraper - INFO - Scraping page 39/50...
+2025-12-31 02:50:07,858 - jumia_scraper - INFO - Excluded (accessory): Support de rotation 360, support de rotation magnétique pour téléphone portable, sur table, dans voiture et bureau (keyword: support)
+2025-12-31 02:50:07,861 - jumia_scraper - INFO - Page 39: extracted 39 phones
+2025-12-31 02:50:07,946 - jumia_scraper - INFO - Saved 39 products to database
+2025-12-31 02:50:07,946 - jumia_scraper - INFO - Page 39: saved 39 (total: 1561)
+2025-12-31 02:50:07,947 - jumia_scraper - INFO - Scraping page 40/50...
+2025-12-31 02:50:10,799 - jumia_scraper - INFO - Page 40: extracted 40 phones
+2025-12-31 02:50:10,894 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:50:10,894 - jumia_scraper - INFO - Page 40: saved 40 (total: 1601)
+2025-12-31 02:50:10,894 - jumia_scraper - INFO - Scraping page 41/50...
+2025-12-31 02:50:13,944 - jumia_scraper - INFO - Page 41: extracted 40 phones
+2025-12-31 02:50:14,046 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:50:14,047 - jumia_scraper - INFO - Page 41: saved 40 (total: 1641)
+2025-12-31 02:50:14,047 - jumia_scraper - INFO - Scraping page 42/50...
+2025-12-31 02:50:16,696 - jumia_scraper - INFO - Page 42: extracted 40 phones
+2025-12-31 02:50:16,744 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:50:16,744 - jumia_scraper - INFO - Page 42: saved 40 (total: 1681)
+2025-12-31 02:50:16,744 - jumia_scraper - INFO - Scraping page 43/50...
+2025-12-31 02:50:19,553 - jumia_scraper - INFO - Page 43: extracted 40 phones
+2025-12-31 02:50:19,600 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:50:19,600 - jumia_scraper - INFO - Page 43: saved 40 (total: 1721)
+2025-12-31 02:50:19,600 - jumia_scraper - INFO - Scraping page 44/50...
+2025-12-31 02:50:22,499 - jumia_scraper - INFO - Page 44: extracted 40 phones
+2025-12-31 02:50:22,544 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:50:22,545 - jumia_scraper - INFO - Page 44: saved 40 (total: 1761)
+2025-12-31 02:50:22,545 - jumia_scraper - INFO - Scraping page 45/50...
+2025-12-31 02:50:25,441 - jumia_scraper - INFO - Page 45: extracted 40 phones
+2025-12-31 02:50:25,491 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:50:25,492 - jumia_scraper - INFO - Page 45: saved 40 (total: 1801)
+2025-12-31 02:50:25,492 - jumia_scraper - INFO - Scraping page 46/50...
+2025-12-31 02:50:28,481 - jumia_scraper - INFO - Excluded (accessory): Samsung GALAXY A07 - 6,7" - 4/64GO - 50 MP - 2 SIM - 4G - 5000MAH - VIOLET - Garantie 24 Mois+CHARGEUR INTEGRE (keyword: chargeur)
+2025-12-31 02:50:28,484 - jumia_scraper - INFO - Page 46: extracted 39 phones
+2025-12-31 02:50:28,527 - jumia_scraper - INFO - Saved 39 products to database
+2025-12-31 02:50:28,528 - jumia_scraper - INFO - Page 46: saved 39 (total: 1840)
+2025-12-31 02:50:28,528 - jumia_scraper - INFO - Scraping page 47/50...
+2025-12-31 02:50:31,423 - jumia_scraper - INFO - Page 47: extracted 40 phones
+2025-12-31 02:50:31,473 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:50:31,473 - jumia_scraper - INFO - Page 47: saved 40 (total: 1880)
+2025-12-31 02:50:31,473 - jumia_scraper - INFO - Scraping page 48/50...
+2025-12-31 02:50:34,080 - jumia_scraper - INFO - Excluded (accessory): Samsung GALAXY A07 - 6,7" - 4/64GO - 50 MP - 2 SIM - 4G - 5000MAH - VERT - Garantie 24 Mois + CHARGEUR INTEGRE (keyword: chargeur)
+2025-12-31 02:50:34,081 - jumia_scraper - INFO - Page 48: extracted 39 phones
+2025-12-31 02:50:34,125 - jumia_scraper - INFO - Saved 39 products to database
+2025-12-31 02:50:34,125 - jumia_scraper - INFO - Page 48: saved 39 (total: 1919)
+2025-12-31 02:50:34,125 - jumia_scraper - INFO - Scraping page 49/50...
+2025-12-31 02:50:37,145 - jumia_scraper - INFO - Page 49: extracted 40 phones
+2025-12-31 02:50:37,185 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:50:37,185 - jumia_scraper - INFO - Page 49: saved 40 (total: 1959)
+2025-12-31 02:50:37,186 - jumia_scraper - INFO - Scraping page 50/50...
+2025-12-31 02:50:39,865 - jumia_scraper - INFO - Page 50: extracted 40 phones
+2025-12-31 02:50:39,909 - jumia_scraper - INFO - Saved 40 products to database
+2025-12-31 02:50:39,909 - jumia_scraper - INFO - Page 50: saved 40 (total: 1999)
+2025-12-31 02:50:39,909 - jumia_scraper - INFO - Scraping complete! Total phones saved: 1999
+2025-12-31 02:50:39,910 - routes - INFO - Manual scrape completed: 1999 products
+2025-12-31 02:50:59,553 - services.chatbot - INFO - 📨 Message utilisateur: salut
+2025-12-31 02:51:02,838 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 02:51:02,881 - services.chatbot - INFO - 🤖 Réponse IA: Wesh ! Comment ça va ? Tu cherches à trouver un nouveau phone ou quelque chose d'autre ? D'après les données, les prix moyen sont de 166 011 FCFA, donc pas trop exagéré, hein ? 😊
+
+Les marques les plus populaires sont Samsung, Tecno, Xiaomi, Infinix et Honor. Si tu veux être un peu plus... raffiné, tu pourrais aller vers Google ou Huawei, qui ont des prix moyens un peu plus élevés. 😏
+
+Qu'est-ce que tu veux faire ? Trouver un deal fumant ou simplement un conseil pour choisir ton prochain phone ? 🤔
+2025-12-31 02:51:45,048 - services.chatbot - INFO - 📨 Message utilisateur: tu as été créé par qui?
+2025-12-31 02:51:47,698 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 02:51:47,701 - services.chatbot - INFO - 🤖 Réponse IA: Je suis un bot créé par Jumia, donc le magasin en ligne où on trouve des produits de tous les genres ! 😊 Ils ont voulu créer un assistant IA qui soit jeune, fun et utile, donc voilà moi ! 🤖
+2025-12-31 02:52:00,794 - services.chatbot - INFO - 📨 Message utilisateur: si j'ai 1000 f?
+2025-12-31 02:52:03,661 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 02:52:03,663 - services.chatbot - INFO - 🤖 Réponse IA: Wesh, t'es ouf ? 1000F, c'est même pas un repas ! 😂 Mais sérieusement, avec ce budget, on va devoir être créatifs. Les produits les moins chers sont entre 5 000 et 384 500 FCFA, donc on pourrait trouver quelque chose de cool dans ce prix range. 
+
+Je te recommande de regarder les modèles les plus basiques des marques comme Samsung, Tecno ou Infinix. Par exemple, le Samsung GALAXY A03s est à 179 000 FCFA, donc presque dans ta zone de prix ! 📈
+
+Qu'est-ce que tu dis ? Veux-tu que je te cherche un deal un peu plus... abordable ? 😊
+2025-12-31 02:58:21,157 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 02:58:21,159 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-31 02:58:21,159 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-31 02:58:21,160 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-31 02:58:21,160 - main - INFO - Starting FastAPI server on http://localhost:8000
+2025-12-31 03:02:02,748 - services.chatbot - INFO - 📨 Message utilisateur: la meilleure promotion est laquelle
+2025-12-31 03:02:15,016 - groq._base_client - INFO - Retrying request to /openai/v1/chat/completions in 0.407317 seconds
+2025-12-31 03:02:25,434 - groq._base_client - INFO - Retrying request to /openai/v1/chat/completions in 0.932397 seconds
+2025-12-31 03:02:36,392 - services.chatbot - ERROR - ❌ Erreur chatbot: Request timed out.
+2025-12-31 03:02:51,926 - services.chatbot - INFO - 📨 Message utilisateur: la meilleure promotion est laquelle
+2025-12-31 03:02:54,972 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-31 03:02:55,012 - services.chatbot - INFO - 🤖 Réponse IA: Wesh ! 🤔 D'après les meilleures affaires actuelles, je dirais que la Samsung GALAXY A36-256G-8Go-NOIR-24 MOIS est la meilleure promotion ! 📈 Un prix de 193 300F (-81%) c'est incroyable ! 🤯 Mais pour être honnête, c'est un peu cher pour un étudiant, ouf ! 😂
+
+D'ailleurs, selon la distribution des prix, la plupart des produits sont entre 5 000 et 384 500 FCFA, donc nous devons trouver quelque chose de mieux que ça... 🤔
+
+Recommandations :
+
+1. Si tu es prêt à patienter, attends une affaire similaire à celle de la Samsung GALAXY A36-256G-8Go-NOIR-24 MOIS.
+2. Opte pour un produit plus abordable comme le Vivo Y85 6 Go + 128 Go 6,22" Grand Écran pour 34 500F (-78%). C'est une affaire plus raisonnable ! 😊
+2025-12-31 03:10:20,271 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-31 03:10:20,273 - apscheduler.scheduler - INFO - Added job "Jumia Scraper Job" to job store "default"
+2025-12-31 03:10:20,273 - apscheduler.scheduler - INFO - Scheduler started
+2025-12-31 03:10:20,274 - scheduler - INFO - Scheduler started (interval=6h)
+2025-12-31 03:10:20,274 - main - INFO - Starting FastAPI server on http://localhost:8000
