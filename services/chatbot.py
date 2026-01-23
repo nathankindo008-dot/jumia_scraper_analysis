@@ -133,6 +133,13 @@ DONNÉES DU DASHBOARD (UTILISE-LES EXPLICITEMENT):
                 for deal in best_deals[:5]:
                     base_prompt += f"  - {deal['brand']} {deal['title'][:40]}... : {deal['price']:,.0f}F (-{deal['discount']:.0f}%)\n"
 
+            # top 5 most expensive phones
+            top_expensive = dashboard.get('top_expensive', [])
+            if top_expensive:
+                base_prompt += "\nTop 5 téléphones les plus chers:\n"
+                for i, phone in enumerate(top_expensive[:5], 1):
+                    base_prompt += f"  {i}. {phone['brand']} - {phone['title']} : {phone['price']:,.0f} FCFA\n"
+
             # Final instruction to use the data
             base_prompt += "\nINSTRUCTION: Quand tu réponds, UTILISE ces indicateurs et réfère-toi explicitement aux valeurs/graphes (par ex. 'd'après la distribution des prix, la plupart des produits sont entre X et Y'), et propose 2 recommandations concrètes basées sur ces données. Reste court (max 120 mots), en français." 
         

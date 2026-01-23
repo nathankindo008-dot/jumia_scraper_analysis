@@ -540,19 +540,32 @@ def get_dashboard_context():
             subquery,
             (PriceHistory.product_id == subquery.c.product_id) & 
             (PriceHistory.snapshot_time == subquery.c.latest)
-        ).scalar() or 0
+        ).filter(PriceHistory.current_price > 0).scalar() or 0
         
         min_price = db.query(func.min(PriceHistory.current_price)).join(
             subquery,
             (PriceHistory.product_id == subquery.c.product_id) & 
             (PriceHistory.snapshot_time == subquery.c.latest)
-        ).scalar() or 0
+        ).filter(PriceHistory.current_price > 0).scalar() or 0
         
         max_price = db.query(func.max(PriceHistory.current_price)).join(
             subquery,
             (PriceHistory.product_id == subquery.c.product_id) & 
             (PriceHistory.snapshot_time == subquery.c.latest)
-        ).scalar() or 0
+        ).filter(PriceHistory.current_price > 0).scalar() or 0
+        
+        # Top 5 téléphones les plus chers
+        top_expensive = db.query(
+            Product.id,
+            Product.title,
+            Product.brand,
+            Product.product_url,
+            PriceHistory.current_price
+        ).join(
+            subquery,
+            (PriceHistory.product_id == subquery.c.product_id) & 
+            (PriceHistory.snapshot_time == subquery.c.latest)
+        ).join(Product).order_by(PriceHistory.current_price.desc()).limit(5).all()
         
         # Top marques
         top_brands = db.query(
@@ -621,6 +634,21 @@ def get_dashboard_context():
             for b in price_by_brand_q
         ]
         
+        # Build top_expensive with proper titles
+        top_expensive_list = []
+        for p in top_expensive:
+            title = p[1]
+            product_url = p[3]
+            brand = p[2]
+            if not title or title == 'N/A':
+                extracted = _extract_title_from_url(product_url)
+                title = extracted if extracted else f"{brand} Premium"
+            top_expensive_list.append({
+                "title": title,
+                "brand": brand,
+                "price": float(p[4]) if p[4] else 0.0
+            })
+        
         return {
             "total_products": total_products,
             "avg_rating": float(avg_rating),
@@ -646,7 +674,8 @@ def get_dashboard_context():
                     "discount": float(d[4]) if d[4] else 0
                 }
                 for d in deals
-            ]
+            ],
+            "top_expensive": top_expensive_list
         }
     finally:
         db.close()
