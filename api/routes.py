@@ -325,43 +325,11 @@ def get_products_with_prices(limit:int=Query(200,le=500)):
         db.close()
 
 
-@router.get("/price-range-today")
-def get_price_range_today():
-    """Get min and max prices for today"""
-    db=get_db_session(engine)
-    try:
-        # Prix min et max du dernier snapshot de chaque produit
-        subquery=db.query(
-            PriceHistory.product_id,
-            func.max(PriceHistory.snapshot_time).label("latest")
-        ).group_by(PriceHistory.product_id).subquery()
-        
-        min_price=db.query(func.min(PriceHistory.current_price)).join(
-            subquery,
-            (PriceHistory.product_id==subquery.c.product_id) & 
-            (PriceHistory.snapshot_time==subquery.c.latest)
-        ).scalar()
-        
-        max_price=db.query(func.max(PriceHistory.current_price)).join(
-            subquery,
-            (PriceHistory.product_id==subquery.c.product_id) & 
-            (PriceHistory.snapshot_time==subquery.c.latest)
-        ).scalar()
-        
-        return {
-            "min_price":float(min_price) if min_price else 0.0,
-            "max_price":float(max_price) if max_price else 0.0
-        }
-    finally:
-        db.close()
-
-
 @router.get("/top-expensive")
-def get_top_expensive(limit:int=Query(5,le=20)):
-    """Get the most expensive products"""
+def get_top_expensive_v1(limit:int=Query(5,le=20)):
+    """Get the most expensive products (deprecated duplicate)"""
     db=get_db_session(engine)
     try:
-        # Top produits les plus chers (dernier snapshot)
         subquery=db.query(
             PriceHistory.product_id,
             func.max(PriceHistory.snapshot_time).label("latest")
@@ -371,6 +339,7 @@ def get_top_expensive(limit:int=Query(5,le=20)):
             Product.id,
             Product.title,
             Product.brand,
+            Product.product_url,
             PriceHistory.current_price
         ).join(
             subquery,
@@ -383,7 +352,8 @@ def get_top_expensive(limit:int=Query(5,le=20)):
                 "id":p[0],
                 "title":p[1],
                 "brand":p[2],
-                "price":float(p[3]) if p[3] else 0.0
+                "product_url":p[3],
+                "price":float(p[4]) if p[4] else 0.0
             }
             for p in products
         ]
@@ -411,26 +381,27 @@ def trigger_scrape_now(background_tasks:BackgroundTasks):
     return {"status":"scraping","message":"Scrape job started in background"}
 @router.get("/price-range-today")
 def get_price_range_today():
-    """Get min and max prices for today"""
+    """Get min and max prices for today (excluding 0 prices)"""
     db=get_db_session(engine)
     try:
-        # Prix min et max du dernier snapshot de chaque produit
+        # Prix min et max du dernier snapshot de chaque produit (prix > 0 seulement)
         subquery=db.query(
             PriceHistory.product_id,
             func.max(PriceHistory.snapshot_time).label("latest")
         ).group_by(PriceHistory.product_id).subquery()
         
+        # Filter: current_price > 0
         min_price=db.query(func.min(PriceHistory.current_price)).join(
             subquery,
             (PriceHistory.product_id==subquery.c.product_id) & 
             (PriceHistory.snapshot_time==subquery.c.latest)
-        ).scalar()
+        ).filter(PriceHistory.current_price > 0).scalar()
         
         max_price=db.query(func.max(PriceHistory.current_price)).join(
             subquery,
             (PriceHistory.product_id==subquery.c.product_id) & 
             (PriceHistory.snapshot_time==subquery.c.latest)
-        ).scalar()
+        ).filter(PriceHistory.current_price > 0).scalar()
         
         return {
             "min_price":float(min_price) if min_price else 0.0,
@@ -438,6 +409,25 @@ def get_price_range_today():
         }
     finally:
         db.close()
+
+
+def _extract_title_from_url(url: str) -> str:
+    """Extract product name from Jumia URL"""
+    import re
+    if not url or '/customer/account/login' in url:
+        return None
+    try:
+        # Get last segment before .html
+        slug = url.split('/')[-1].split('.html')[0]
+        # Remove trailing product ID (numbers at end)
+        slug = re.sub(r'-\d{6,}$', '', slug)
+        # Replace dashes with spaces
+        name = slug.replace('-', ' ')
+        # Capitalize words
+        name = ' '.join(word.capitalize() for word in name.split())
+        return name if name else None
+    except:
+        return None
 
 
 @router.get("/top-expensive")
@@ -455,6 +445,7 @@ def get_top_expensive(limit:int=Query(5,le=20)):
             Product.id,
             Product.title,
             Product.brand,
+            Product.product_url,
             PriceHistory.current_price
         ).join(
             subquery,
@@ -462,15 +453,23 @@ def get_top_expensive(limit:int=Query(5,le=20)):
             (PriceHistory.snapshot_time==subquery.c.latest)
         ).join(Product).order_by(PriceHistory.current_price.desc()).limit(limit).all()
         
-        return [
-            {
-                "id":p[0],
-                "title":p[1],
-                "brand":p[2],
-                "price":float(p[3]) if p[3] else 0.0
-            }
-            for p in products
-        ]
+        result = []
+        for p in products:
+            title = p[1]
+            product_url = p[3]
+            brand = p[2]
+            # Si title est N/A ou vide, essayer d'extraire depuis l'URL
+            if not title or title == 'N/A':
+                extracted = _extract_title_from_url(product_url)
+                title = extracted if extracted else f"{brand} Premium"
+            result.append({
+                "id": p[0],
+                "title": title,
+                "brand": brand,
+                "product_url": product_url,
+                "price": float(p[4]) if p[4] else 0.0
+            })
+        return result
     finally:
         db.close()
 

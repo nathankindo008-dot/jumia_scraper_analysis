@@ -21,7 +21,15 @@ class ChatBot:
             logger.warning("module 'groq' not found — chatbot disabled. Install 'groq' to enable it.")
             self.client = None
         else:
-            self.client = Groq(api_key=api_key)
+            if not api_key:
+                logger.warning("GROQ_API_KEY not provided — chatbot disabled")
+                self.client = None
+            else:
+                try:
+                    self.client = Groq(api_key=api_key)
+                except Exception as e:
+                    logger.warning(f"Failed to initialize Groq client: {e}")
+                    self.client = None
         self.conversation_history = []
         self.model = "llama-3.1-8b-instant"
         self.api_url = "http://localhost:8000/api"
@@ -40,7 +48,7 @@ class ChatBot:
         """Crée le prompt avec PERSONNALITÉ + DONNÉES RÉELLES"""
         dashboard = self.get_dashboard_data()
         
-        base_prompt = """TU ES JUMIA BOT - Assistant IA (jeune, fun, utile).
+        base_prompt = """TU ES JUMIA BOT - Assistant IA (expert jumia).
 
 🎯 PERSONNALITÉ & ATTITUDE:
 - Tu es AMUSANT, SOCIABLE et BLAGUEUR (pas ennuyeux!)
@@ -48,8 +56,6 @@ class ChatBot:
 - Tu fais des vannes pertinentes sur les prix, les marques, les hésitations
 - Tu utilises des EMOJIS pour être cool et expressif
 - Tu peux être SARCASTIQUE mais toujours AIDANT
-- Ton ton: jeune, fun, argot (genre, wesh, c'est fou, ouf, etc.)
-- JAMAIS méchant, juste taquin et sympa
 
 📱 TU AIDES À:
 - Trouver les meilleurs téléphones selon le budget (même si c'est 1000F!)

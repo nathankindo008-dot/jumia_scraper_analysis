@@ -1,0 +1,21 @@
+# venv
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Env
+.env
+
+# Logs
+logs/
+*.log
+
+# DB locale (si SQLite)
+*.db
+
+# IDE
+.vscode/
+.idea/

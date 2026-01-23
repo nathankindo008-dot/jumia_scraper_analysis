@@ -4,6 +4,8 @@ from datetime import datetime
 import requests
 from bs4 import BeautifulSoup
 import re
+import random
+from playwright.sync_api import sync_playwright
 from sqlalchemy.orm import Session
 from config.settings import JUMIA_BASE_URL, HEADERS, REQUEST_DELAY, REQUEST_TIMEOUT, MAX_RETRIES, RETRY_DELAY, EXCLUDE_KEYWORDS, LOG_FILE, LOG_FORMAT
 from scraper.models import Product, PriceHistory, RatingHistory
@@ -14,18 +16,42 @@ logging.basicConfig(level=logging.INFO, format=LOG_FORMAT, handlers=[logging.Fil
 class JumiaScraper:
     def __init__(self):
         self.base_url = "https://www.jumia.ci/smartphones/"
-        self.session = requests.Session()
-        self.session.headers.update(HEADERS)
+        self.playwright = sync_playwright().start()
+        self.browser = self.playwright.chromium.launch(headless=True)
+        user_agents = [
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:121.0) Gecko/20100101 Firefox/121.0",
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Safari/605.1.15",
+            "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        ]
+        self.context = self.browser.new_context(
+            user_agent=random.choice(user_agents),
+            extra_http_headers={
+                "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+                "Accept-Language": "fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7",
+                "Accept-Encoding": "gzip, deflate, br",
+                "DNT": "1",
+                "Connection": "keep-alive",
+                "Upgrade-Insecure-Requests": "1",
+                "Sec-Fetch-Dest": "document",
+                "Sec-Fetch-Mode": "navigate",
+                "Sec-Fetch-Site": "none",
+                "Sec-Fetch-User": "?1",
+                "Cache-Control": "max-age=0",
+                "Referer": "https://www.jumia.ci",
+            }
+        )
+        self.page = self.context.new_page()
 
     def fetch_page(self, page_number: int):
         url = f"{self.base_url}?page={page_number}"
         for attempt in range(1, MAX_RETRIES + 1):
             try:
                 time.sleep(REQUEST_DELAY)
-                r = self.session.get(url, timeout=REQUEST_TIMEOUT, allow_redirects=True)
-                r.raise_for_status()
-                return r.text
-            except requests.RequestException as e:
+                self.page.goto(url, timeout=REQUEST_TIMEOUT * 1000)
+                return self.page.content()
+            except Exception as e:
                 logger.warning(f"fetch_page error attempt={attempt} url={url} err={e}")
                 if attempt < MAX_RETRIES:
                     time.sleep(RETRY_DELAY * attempt)
@@ -60,12 +86,16 @@ class JumiaScraper:
         raw_price = price_tag.text.strip() if price_tag else ""
         price = self._clean_price(raw_price)
 
+        # Sanity check: if price is unrealistically high, set to 0
+        if price > 10000000:
+            price = 0.0
+
         old_price_tag = article.find("div", class_="old")
         old_price = None
         if old_price_tag:
             raw_old = old_price_tag.text.strip()
             old_price = self._clean_price(raw_old)
-            if old_price == 0:
+            if old_price == 0 or old_price > 10000000:
                 old_price = None
 
         discount_percent = None
