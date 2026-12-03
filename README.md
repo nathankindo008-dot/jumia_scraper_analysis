@@ -1,5 +1,8 @@
 # 📱 Jumia Scraper CI — Smartphones Analytics Dashboard
 
+🇫🇷 **Documentation complète en français ci-dessous** · 🇬🇧 **[English version](#-english)**
+
+
 > Système complet de scraping + API + dashboard pour collecter et analyser les prix des smartphones sur Jumia Côte d'Ivoire en temps réel
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
@@ -295,3 +298,105 @@ MIT License - Libre d'utilisation et modification. Voir le fichier `LICENSE`.
 **Fait avec ❤️ en Côte d'Ivoire 🇨🇮**
 
 *Dernière mise à jour: 31 Décembre 2025*
+---
+
+## 🇬🇧 English
+
+> Complete scraping + API + dashboard system that collects and analyses smartphone prices on
+> **Jumia Côte d'Ivoire** in near real time.
+
+### 🎯 What it does
+
+Smartphone prices on Jumia CI shift daily, and the site gives no way to track that movement or compare
+brands on price. This project builds the missing analytics layer: it scrapes the catalogue, keeps a
+price history, and exposes everything through an API, a live dashboard and a conversational assistant.
+
+### 🧩 Features
+
+**📊 Interactive dashboard**
+- **6 live KPIs**: total products · average price · unique brands · min/max · active deals
+- **4 interactive charts** (Chart.js): price history over time, top 8 brands (doughnut),
+  price distribution by bracket (histogram), top 8 most expensive brands (horizontal bars)
+- Top 5 most expensive products, plus a full table of the first 50
+- **Responsive** (mobile-friendly) with **dark mode**
+
+**🤖 Conversational AI assistant**
+The assistant parses each message to extract three things, then recommends the **top 3 matches**
+from the database:
+
+| It extracts | Example |
+|---|---|
+| **Budget** | "150k max" |
+| **Preferred brand** | Samsung, Apple, Xiaomi… |
+| **Intended use** | gaming, photography, battery life |
+
+```
+👤 "I've got 200k, I want a good camera"
+🤖 "Here are 3 Samsung / Google Pixel options for you…"
+```
+
+**🕷️ Intelligent scraper**
+- Scrapes the Jumia CI smartphone category
+- **Automatic brand detection and normalisation** (e.g. reseller aliases mapped to the real brand)
+- **Accessory filtering** — cables, chargers, cases, power banks and the like are rejected
+  via `EXCLUDE_KEYWORDS`
+- **Daily price tracking** and **deal detection** (discount % computed)
+- **Retry handling** (3 attempts) and a **2-second delay** between requests
+- Detailed file logging
+
+**💾 Database**
+Products (title, brand, price, images, specs), price history, rating history.
+SQLite for development, PostgreSQL-ready for production.
+
+### 📡 API endpoints
+
+| Method | Route | Description |
+|---|---|---|
+| `GET` | `/api/stats` | Global stats (total, average, brands) |
+| `GET` | `/api/brands` | Brand list with counts |
+| `GET` | `/api/products-with-prices?limit=100` | Products with current prices |
+| `GET` | `/api/top-expensive?limit=5` | Most expensive products |
+| `GET` | `/api/price-history-daily` | Daily price history |
+| `GET` | `/api/price-range-today` | Today's min/max price |
+| `GET` | `/api/deals-count` | Number of active deals |
+| `POST` | `/api/scrape-now` | Trigger a manual scrape |
+| `POST` | `/api/chat` | AI chat (body: `{"message": "..."}`) |
+| `POST` | `/api/chat/clear` | Reset the conversation |
+
+### 🚀 Quick start
+
+```bash
+git clone https://github.com/nathankindo008-dot/jumia_scraper_analysis.git
+cd jumia_scraper_analysis
+
+python -m venv venv
+source venv/bin/activate        # Windows: venv\Scripts\activate
+pip install -r requirements.txt
+
+cp .env.example .env            # then fill in your configuration
+python scraper/db_init.py       # create the tables
+python start.py                 # launch the server
+```
+
+Then open the dashboard in your browser. `run_scraper.py` triggers a scrape from the command line.
+
+### 🛠️ Tech stack
+
+| Layer | Technologies |
+|---|---|
+| API | FastAPI 0.104+ |
+| Database | SQLAlchemy, SQLite (dev) / PostgreSQL (prod) |
+| Scraping | requests, BeautifulSoup |
+| Frontend | Chart.js, Tailwind CSS |
+| Scheduling | Custom scheduler (`services/scheduler.py`) |
+
+### ⚖️ Scraping conduct
+
+The scraper applies a **2-second delay** between requests, caps retries at 3, and collects only public
+product data (title, brand, price, image, specs) — no personal data. Educational project.
+
+> ℹ️ Code, API responses and the rest of this documentation are in **French**.
+
+### 📄 Licence
+
+MIT — free to use and modify. See the `LICENSE` file.
